@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-30",
+  "description": "用户明确表示自己没有的 Duel Links HERO 相关卡。后续牌池收窄与规则模拟默认这些卡不可用。",
+  "missing": [
+    {
+      "id": "elemental-hero-spirit-of-neos",
+      "name_en": "Elemental HERO Spirit of Neos",
+      "name_cn_ref": "元素－英雄 新宇侠之精灵"
+    },
+    {
+      "id": "elemental-hero-solid-soldier",
+      "name_en": "Elemental HERO Solid Soldier",
+      "name_cn_ref": "元素－英雄 固态人"
+    }
+  ]
+}
