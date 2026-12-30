@@ -1,0 +1,17 @@
+{
+  "id": "elemental-hero-thunder-giant",
+  "name_cn": "元素－英雄 雷霆巨人",
+  "name_en": "Elemental HERO Thunder Giant",
+  "card_category": "融合怪兽",
+  "attribute": "光",
+  "level": 6,
+  "atk": 2400,
+  "def": 1500,
+  "monster_type": "战士族",
+  "card_flags": ["融合", "效果"],
+  "materials_text": "“元素－英雄 闪光人”＋“元素－英雄 黏土人”",
+  "text_cn": "“元素－英雄 闪光人”＋“元素－英雄 黏土人”\n此卡仅可以融合召唤特殊召唤。1回合1次，可舍弃1张手牌并发动。选择场上1只原本攻击力低于此卡攻击力的怪兽破坏。",
+  "text_source": "Duel Links 游戏内中文卡面（用户截图逐字转录）",
+  "source": "user_screenshot",
+  "tags": ["元素－英雄", "雷霆巨人", "融合", "战士族", "光属性"]
+}
