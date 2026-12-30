@@ -78,6 +78,14 @@ tests/            标准库 unittest
 没有真实回放数据时，默认路线是**规则驱动的组合搜索与约束评估**，
 而不是硬做行为克隆；行为克隆只在拿到真实对局数据后作为补充。
 
+## 卡池清单
+
+[`data/catalog/`](data/catalog/) 下维护 Duel Links Speed Duel 口径的 HERO 相关卡池清单：
+
+- [`duel_links_hero_cards.md`](data/catalog/duel_links_hero_cards.md)：分组勾选清单，用于标出没有的卡；
+- [`duel_links_hero_cards.json`](data/catalog/duel_links_hero_cards.json)：机器可读版本；
+- 不包含 Rush Duel 卡，也不包含泛用手坑/泛用魔陷。
+
 ## 下一步方向
 
 1. 从 `duel-links-lite` 或真实对局记录导入英雄卡组回放，转成上述 JSONL；
