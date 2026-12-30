@@ -1,0 +1,17 @@
+{
+  "id": "elemental-hero-flame-wingman",
+  "name_cn": "元素－英雄 火焰翼人",
+  "name_en": "Elemental HERO Flame Wingman",
+  "card_category": "融合怪兽",
+  "attribute": "风",
+  "level": 6,
+  "atk": 2100,
+  "def": 1200,
+  "monster_type": "战士族",
+  "card_flags": ["融合", "效果"],
+  "materials_text": "“元素－英雄 羽毛人”＋“元素－英雄 爆炎女郎”",
+  "text_cn": "“元素－英雄 羽毛人”＋“元素－英雄 爆炎女郎”\n此卡仅可以融合召唤方式特殊召唤。①：此卡战斗破坏怪兽并将其送至墓地的情况下发动。给予对手该怪兽的原本攻击力数值的伤害。",
+  "text_source": "Duel Links 游戏内中文卡面（用户截图逐字转录）",
+  "source": "user_screenshot",
+  "tags": ["元素－英雄", "火焰翼人", "融合", "战士族", "风属性"]
+}

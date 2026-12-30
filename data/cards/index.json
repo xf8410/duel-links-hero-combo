@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "description": "Duel Links 游戏内中文卡面原文索引；同名卡可投入多张，本索引只按卡名去重，不表示卡组投入张数。",
+  "cards": [
+    {
+      "id": "elemental-hero-neos-knight",
+      "name_cn": "元素－英雄 新宇侠骑士",
+      "name_en": "Elemental HERO Neos Knight",
+      "file": "elemental-hero-neos-knight.json"
+    },
+    {
+      "id": "elemental-hero-shining-flare-wingman",
+      "name_cn": "元素－英雄 闪耀光焰翼人",
+      "name_en": "Elemental HERO Shining Flare Wingman",
+      "file": "elemental-hero-shining-flare-wingman.json"
+    },
+    {
+      "id": "elemental-hero-flame-wingman",
+      "name_cn": "元素－英雄 火焰翼人",
+      "name_en": "Elemental HERO Flame Wingman",
+      "file": "elemental-hero-flame-wingman.json"
+    }
+  ]
+}

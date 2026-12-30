@@ -1,0 +1,17 @@
+{
+  "id": "elemental-hero-shining-flare-wingman",
+  "name_cn": "元素－英雄 闪耀光焰翼人",
+  "name_en": "Elemental HERO Shining Flare Wingman",
+  "card_category": "融合怪兽",
+  "attribute": "光",
+  "level": 8,
+  "atk": 2500,
+  "def": 2100,
+  "monster_type": "战士族",
+  "card_flags": ["融合", "效果"],
+  "materials_text": "“元素－英雄 火焰翼人”＋“元素－英雄 闪光人”",
+  "text_cn": "“元素－英雄 火焰翼人”＋“元素－英雄 闪光人”\n此卡仅可以融合召唤方式特殊召唤。①：此卡的攻击力上升相当于自己墓地的“元素－英雄”卡数量×300的数值。②：此卡战斗破坏怪兽并将其送至墓地的情况下发动。给予对手该怪兽的原本攻击力数值的伤害。",
+  "text_source": "Duel Links 游戏内中文卡面（用户截图逐字转录）",
+  "source": "user_screenshot",
+  "tags": ["元素－英雄", "火焰翼人", "融合", "战士族", "光属性"]
+}

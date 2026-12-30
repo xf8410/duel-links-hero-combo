@@ -1,0 +1,17 @@
+{
+  "id": "elemental-hero-neos-knight",
+  "name_cn": "元素－英雄 新宇侠骑士",
+  "name_en": "Elemental HERO Neos Knight",
+  "card_category": "融合怪兽",
+  "attribute": "光",
+  "level": 7,
+  "atk": 2500,
+  "def": 1000,
+  "monster_type": "战士族",
+  "card_flags": ["融合", "效果"],
+  "materials_text": "“元素－英雄 新宇侠”＋战士族怪兽",
+  "text_cn": "“元素－英雄 新宇侠”＋战士族怪兽\n此卡只可以融合召唤特殊召唤。此卡的攻击力上升作为此卡融合素材中除“元素－英雄 新宇侠”以外的怪兽攻击力的一半数值。此卡可在1次战斗阶段进行2次攻击。此卡进行战斗的场合，对手玩家受到的战斗伤害变成0。",
+  "text_source": "Duel Links 游戏内中文卡面（用户截图逐字转录）",
+  "source": "user_screenshot",
+  "tags": ["元素－英雄", "新宇侠", "融合", "战士族", "光属性"]
+}
