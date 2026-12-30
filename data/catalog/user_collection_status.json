@@ -23,7 +23,7 @@
     {
       "id": "elemental-hero-stratos",
       "name_en": "Elemental HERO Stratos",
-      "name_cn_ref": "元素－英雄 大气人",
+      "name_cn_ref": "元素－英雄 天空侠",
       "name_cn_user": "元素－英雄 天空侠",
       "quantity": 1,
       "in_hero_catalog": true
@@ -71,8 +71,8 @@
     {
       "id": "destiny-hero-plasma",
       "name_en": "Destiny HERO - Plasma",
-      "name_cn_ref": "命运－英雄 血魔-D",
-      "name_cn_user": "命运英雄 血魔帝",
+      "name_cn_ref": "命运－英雄 血魔帝",
+      "name_cn_user": "命运－英雄 血魔帝",
       "quantity": 1,
       "in_hero_catalog": true
     },
@@ -112,7 +112,7 @@
     {
       "id": "destiny-hero-fear-monger",
       "name_en": "Destiny HERO - Fear Monger",
-      "name_cn_ref": "命运英雄 破灭人",
+      "name_cn_ref": "命运英雄 破灭小子",
       "name_cn_user": "命运英雄 破灭小子",
       "quantity": 5,
       "in_hero_catalog": true
@@ -120,7 +120,7 @@
     {
       "id": "destiny-hero-defender",
       "name_en": "Destiny HERO - Defender",
-      "name_cn_ref": "命运英雄 防御人",
+      "name_cn_ref": "命运英雄 防御小子",
       "name_cn_user": "命运英雄 防御小子",
       "quantity": 2,
       "in_hero_catalog": true

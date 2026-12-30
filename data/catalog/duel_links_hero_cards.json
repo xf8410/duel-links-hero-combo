@@ -5,48 +5,30 @@
   "total": 213,
   "cards": [
     {
-      "id": "destiny-hero-blade-master",
-      "name_en": "Destiny HERO - Blade Master",
-      "name_cn_ref": "命运英雄 匕首人",
-      "category": "Destiny HERO",
-      "card_types": "[怪兽|效果] 战士/暗\n[★3] 300/600",
-      "ygopro_cid": 6752,
-      "has_in_game_text": false
-    },
-    {
-      "id": "destiny-hero-captain-tenacious",
-      "name_en": "Destiny HERO - Captain Tenacious",
-      "name_cn_ref": "命运英雄 顽强人",
-      "category": "Destiny HERO",
-      "card_types": "[怪兽|效果] 战士/暗\n[★3] 800/800",
-      "ygopro_cid": 6659,
-      "has_in_game_text": false
-    },
-    {
-      "id": "destiny-hero-celestial",
-      "name_en": "Destiny HERO - Celestial",
-      "name_cn_ref": "命运－英雄 神性魔侠",
-      "category": "Destiny HERO",
-      "card_types": "[怪兽|效果] 战士/暗\n[★4] 1600/1400",
-      "ygopro_cid": 12707,
-      "has_in_game_text": false
-    },
-    {
-      "id": "destiny-hero-dangerous",
-      "name_en": "Destiny HERO - Dangerous",
-      "name_cn_ref": "命运－英雄 绝命魔侠",
-      "category": "Destiny HERO",
-      "card_types": "[怪兽|效果|融合] 战士/暗\n[★6] 2000/2600",
-      "ygopro_cid": 12694,
-      "has_in_game_text": false
-    },
-    {
       "id": "destiny-hero-dark-angel",
       "name_en": "Destiny HERO - Dark Angel",
       "name_cn_ref": "命运－英雄 暗黑天使",
       "category": "Destiny HERO",
       "card_types": "[怪兽|效果] 战士/暗\n[★1] 0/0",
       "ygopro_cid": 12706,
+      "has_in_game_text": false
+    },
+    {
+      "id": "destiny-hero-drawhand",
+      "name_en": "Destiny HERO - Drawhand",
+      "name_cn_ref": "命运－英雄 拔枪魔侠",
+      "category": "Destiny HERO",
+      "card_types": "[怪兽|效果] 战士/暗\n[★4] 1600/800",
+      "ygopro_cid": 14259,
+      "has_in_game_text": false
+    },
+    {
+      "id": "destiny-hero-dynatag",
+      "name_en": "Destiny HERO - Dynatag",
+      "name_cn_ref": "命运－英雄 爆破魔侠",
+      "category": "Destiny HERO",
+      "card_types": "[怪兽|效果] 战士/暗\n[★5] 1000/1000",
+      "ygopro_cid": 12703,
       "has_in_game_text": false
     },
     {
@@ -59,93 +41,12 @@
       "has_in_game_text": false
     },
     {
-      "id": "destiny-hero-decider",
-      "name_en": "Destiny HERO - Decider",
-      "name_cn_ref": "命运－英雄 决断魔侠",
+      "id": "destiny-hero-dystopia",
+      "name_en": "Destiny HERO - Dystopia",
+      "name_cn_ref": "命运－英雄 敌托邦魔侠",
       "category": "Destiny HERO",
-      "card_types": "[怪兽|效果] 战士/暗\n[★4] 1600/1000",
-      "ygopro_cid": 12704,
-      "has_in_game_text": false
-    },
-    {
-      "id": "destiny-hero-defender",
-      "name_en": "Destiny HERO - Defender",
-      "name_cn_ref": "命运英雄 防御人",
-      "category": "Destiny HERO",
-      "card_types": "[怪兽|效果] 战士/暗\n[★4] 100/2700",
-      "ygopro_cid": 6755,
-      "has_in_game_text": false
-    },
-    {
-      "id": "destiny-hero-denier",
-      "name_en": "Destiny HERO - Denier",
-      "name_cn_ref": "命运－英雄 否决魔侠",
-      "category": "Destiny HERO",
-      "card_types": "[怪兽|效果] 战士/暗\n[★3] 1100/600",
-      "ygopro_cid": 16504,
-      "has_in_game_text": false
-    },
-    {
-      "id": "destiny-hero-departed",
-      "name_en": "Destiny HERO - Departed",
-      "name_cn_ref": "命运英雄 死逝人",
-      "category": "Destiny HERO",
-      "card_types": "[怪兽|效果] 战士/暗\n[★2] 1000/0",
-      "ygopro_cid": 7417,
-      "has_in_game_text": false
-    },
-    {
-      "id": "destiny-hero-destro-dogma",
-      "name_en": "Destiny HERO - Destro-Dogma",
-      "name_cn_ref": "命运－英雄 死亡教义魔侠",
-      "category": "Destiny HERO",
-      "card_types": "[怪兽|效果|特殊召唤] 战士/暗\n[★8] 3400/2400",
-      "ygopro_cid": 23343,
-      "has_in_game_text": false
-    },
-    {
-      "id": "destiny-hero-destroyer-phoenix-enforcer",
-      "name_en": "Destiny HERO - Destroyer Phoenix Enforcer",
-      "name_cn_ref": "命运－英雄 毁灭不死鸟魔侠",
-      "category": "Destiny HERO",
-      "card_types": "[怪兽|效果|融合] 战士/暗\n[★8] 2500/2100",
-      "ygopro_cid": 16524,
-      "has_in_game_text": false
-    },
-    {
-      "id": "destiny-hero-diamond-dude",
-      "name_en": "Destiny HERO - Diamond Dude",
-      "name_cn_ref": "命运－英雄 钻石魔侠",
-      "category": "Destiny HERO",
-      "card_types": "[怪兽|效果] 战士/暗\n[★4] 1400/1600",
-      "ygopro_cid": 6660,
-      "has_in_game_text": false
-    },
-    {
-      "id": "destiny-hero-disk-commander",
-      "name_en": "Destiny HERO - Disk Commander",
-      "name_cn_ref": "命运－英雄 光盘魔侠",
-      "category": "Destiny HERO",
-      "card_types": "[怪兽|效果] 战士/暗\n[★1] 300/300",
-      "ygopro_cid": 7095,
-      "has_in_game_text": false
-    },
-    {
-      "id": "destiny-hero-dogma",
-      "name_en": "Destiny HERO - Dogma",
-      "name_cn_ref": "命运－英雄 教义魔侠",
-      "category": "Destiny HERO",
-      "card_types": "[怪兽|效果|特殊召唤] 战士/暗\n[★8] 3400/2400",
-      "ygopro_cid": 6757,
-      "has_in_game_text": false
-    },
-    {
-      "id": "destiny-hero-dominance",
-      "name_en": "Destiny HERO - Dominance",
-      "name_cn_ref": "命运－英雄 统治魔侠",
-      "category": "Destiny HERO",
-      "card_types": "[怪兽|效果|融合] 战士/暗\n[★10] 2900/2600",
-      "ygopro_cid": 14281,
+      "card_types": "[怪兽|效果|融合] 战士/暗\n[★8] 2800/2400",
+      "ygopro_cid": 12705,
       "has_in_game_text": false
     },
     {
@@ -167,21 +68,57 @@
       "has_in_game_text": false
     },
     {
-      "id": "destiny-hero-double-dude",
-      "name_en": "Destiny HERO - Double Dude",
-      "name_cn_ref": "命运英雄 双身人",
+      "id": "destiny-hero-denier",
+      "name_en": "Destiny HERO - Denier",
+      "name_cn_ref": "命运－英雄 否决魔侠",
       "category": "Destiny HERO",
-      "card_types": "[怪兽|效果] 战士/暗\n[★6] 1000/1000",
-      "ygopro_cid": 6754,
+      "card_types": "[怪兽|效果] 战士/暗\n[★3] 1100/600",
+      "ygopro_cid": 16504,
       "has_in_game_text": false
     },
     {
-      "id": "destiny-hero-drawhand",
-      "name_en": "Destiny HERO - Drawhand",
-      "name_cn_ref": "命运－英雄 拔枪魔侠",
+      "id": "destiny-hero-disk-commander",
+      "name_en": "Destiny HERO - Disk Commander",
+      "name_cn_ref": "命运－英雄 光盘魔侠",
       "category": "Destiny HERO",
-      "card_types": "[怪兽|效果] 战士/暗\n[★4] 1600/800",
-      "ygopro_cid": 14259,
+      "card_types": "[怪兽|效果] 战士/暗\n[★1] 300/300",
+      "ygopro_cid": 7095,
+      "has_in_game_text": false
+    },
+    {
+      "id": "destiny-hero-destroyer-phoenix-enforcer",
+      "name_en": "Destiny HERO - Destroyer Phoenix Enforcer",
+      "name_cn_ref": "命运－英雄 毁灭不死鸟魔侠",
+      "category": "Destiny HERO",
+      "card_types": "[怪兽|效果|融合] 战士/暗\n[★8] 2500/2100",
+      "ygopro_cid": 16524,
+      "has_in_game_text": false
+    },
+    {
+      "id": "destiny-hero-dogma",
+      "name_en": "Destiny HERO - Dogma",
+      "name_cn_ref": "命运－英雄 教义魔侠",
+      "category": "Destiny HERO",
+      "card_types": "[怪兽|效果|特殊召唤] 战士/暗\n[★8] 3400/2400",
+      "ygopro_cid": 6757,
+      "has_in_game_text": false
+    },
+    {
+      "id": "destiny-hero-decider",
+      "name_en": "Destiny HERO - Decider",
+      "name_cn_ref": "命运－英雄 决断魔侠",
+      "category": "Destiny HERO",
+      "card_types": "[怪兽|效果] 战士/暗\n[★4] 1600/1000",
+      "ygopro_cid": 12704,
+      "has_in_game_text": false
+    },
+    {
+      "id": "destiny-hero-dangerous",
+      "name_en": "Destiny HERO - Dangerous",
+      "name_cn_ref": "命运－英雄 绝命魔侠",
+      "category": "Destiny HERO",
+      "card_types": "[怪兽|效果|融合] 战士/暗\n[★6] 2000/2600",
+      "ygopro_cid": 12694,
       "has_in_game_text": false
     },
     {
@@ -203,6 +140,42 @@
       "has_in_game_text": false
     },
     {
+      "id": "destiny-hero-dusktopia",
+      "name_en": "Destiny HERO - Dusktopia",
+      "name_cn_ref": "命运－英雄 暮托邦魔侠",
+      "category": "Destiny HERO",
+      "card_types": "[怪兽|效果|融合] 战士/暗\n[★10] 3000/3000",
+      "ygopro_cid": 13154,
+      "has_in_game_text": false
+    },
+    {
+      "id": "destiny-hero-celestial",
+      "name_en": "Destiny HERO - Celestial",
+      "name_cn_ref": "命运－英雄 神性魔侠",
+      "category": "Destiny HERO",
+      "card_types": "[怪兽|效果] 战士/暗\n[★4] 1600/1400",
+      "ygopro_cid": 12707,
+      "has_in_game_text": false
+    },
+    {
+      "id": "destiny-hero-destro-dogma",
+      "name_en": "Destiny HERO - Destro-Dogma",
+      "name_cn_ref": "命运－英雄 死亡教义魔侠",
+      "category": "Destiny HERO",
+      "card_types": "[怪兽|效果|特殊召唤] 战士/暗\n[★8] 3400/2400",
+      "ygopro_cid": 23343,
+      "has_in_game_text": false
+    },
+    {
+      "id": "destiny-hero-dominance",
+      "name_en": "Destiny HERO - Dominance",
+      "name_cn_ref": "命运－英雄 统治魔侠",
+      "category": "Destiny HERO",
+      "card_types": "[怪兽|效果|融合] 战士/暗\n[★10] 2900/2600",
+      "ygopro_cid": 14281,
+      "has_in_game_text": false
+    },
+    {
       "id": "destiny-hero-dreadnought-master",
       "name_en": "Destiny HERO - Dreadnought Master",
       "name_cn_ref": "命运－英雄 无惧魔侠",
@@ -221,12 +194,30 @@
       "has_in_game_text": false
     },
     {
-      "id": "destiny-hero-dreamer",
-      "name_en": "Destiny HERO - Dreamer",
-      "name_cn_ref": "命运英雄 梦乡人",
+      "id": "destiny-hero-malicious",
+      "name_en": "Destiny HERO - Malicious",
+      "name_cn_ref": "命运－英雄 邪虐魔侠",
       "category": "Destiny HERO",
-      "card_types": "[怪兽|效果] 战士/暗\n[★1] 0/600",
-      "ygopro_cid": 13153,
+      "card_types": "[怪兽|效果] 战士/暗\n[★6] 800/800",
+      "ygopro_cid": 6949,
+      "has_in_game_text": false
+    },
+    {
+      "id": "destiny-hero-plasma",
+      "name_en": "Destiny HERO - Plasma",
+      "name_cn_ref": "命运－英雄 血魔帝",
+      "category": "Destiny HERO",
+      "card_types": "[怪兽|效果|特殊召唤] 战士/暗\n[★8] 1900/600",
+      "ygopro_cid": 7096,
+      "has_in_game_text": false
+    },
+    {
+      "id": "destiny-hero-diamond-dude",
+      "name_en": "Destiny HERO - Diamond Dude",
+      "name_cn_ref": "命运－英雄 钻石魔侠",
+      "category": "Destiny HERO",
+      "card_types": "[怪兽|效果] 战士/暗\n[★4] 1400/1600",
+      "ygopro_cid": 6660,
       "has_in_game_text": false
     },
     {
@@ -239,6 +230,24 @@
       "has_in_game_text": false
     },
     {
+      "id": "destiny-hero-blade-master",
+      "name_en": "Destiny HERO - Blade Master",
+      "name_cn_ref": "命运英雄 匕首人",
+      "category": "Destiny HERO",
+      "card_types": "[怪兽|效果] 战士/暗\n[★3] 300/600",
+      "ygopro_cid": 6752,
+      "has_in_game_text": false
+    },
+    {
+      "id": "destiny-hero-defender",
+      "name_en": "Destiny HERO - Defender",
+      "name_cn_ref": "命运英雄 防御小子",
+      "category": "Destiny HERO",
+      "card_types": "[怪兽|效果] 战士/暗\n[★4] 100/2700",
+      "ygopro_cid": 6755,
+      "has_in_game_text": false
+    },
+    {
       "id": "destiny-hero-dunker",
       "name_en": "Destiny HERO - Dunker",
       "name_cn_ref": "命运英雄 扣杀人",
@@ -248,192 +257,57 @@
       "has_in_game_text": false
     },
     {
-      "id": "destiny-hero-dusktopia",
-      "name_en": "Destiny HERO - Dusktopia",
-      "name_cn_ref": "命运－英雄 暮托邦魔侠",
+      "id": "destiny-hero-dreamer",
+      "name_en": "Destiny HERO - Dreamer",
+      "name_cn_ref": "命运英雄 梦乡人",
       "category": "Destiny HERO",
-      "card_types": "[怪兽|效果|融合] 战士/暗\n[★10] 3000/3000",
-      "ygopro_cid": 13154,
-      "has_in_game_text": false
-    },
-    {
-      "id": "destiny-hero-dynatag",
-      "name_en": "Destiny HERO - Dynatag",
-      "name_cn_ref": "命运－英雄 爆破魔侠",
-      "category": "Destiny HERO",
-      "card_types": "[怪兽|效果] 战士/暗\n[★5] 1000/1000",
-      "ygopro_cid": 12703,
-      "has_in_game_text": false
-    },
-    {
-      "id": "destiny-hero-dystopia",
-      "name_en": "Destiny HERO - Dystopia",
-      "name_cn_ref": "命运－英雄 敌托邦魔侠",
-      "category": "Destiny HERO",
-      "card_types": "[怪兽|效果|融合] 战士/暗\n[★8] 2800/2400",
-      "ygopro_cid": 12705,
+      "card_types": "[怪兽|效果] 战士/暗\n[★1] 0/600",
+      "ygopro_cid": 13153,
       "has_in_game_text": false
     },
     {
       "id": "destiny-hero-fear-monger",
       "name_en": "Destiny HERO - Fear Monger",
-      "name_cn_ref": "命运英雄 破灭人",
+      "name_cn_ref": "命运英雄 破灭小子",
       "category": "Destiny HERO",
       "card_types": "[怪兽|效果] 战士/暗\n[★4] 1000/1000",
       "ygopro_cid": 6756,
       "has_in_game_text": false
     },
     {
-      "id": "destiny-hero-malicious",
-      "name_en": "Destiny HERO - Malicious",
-      "name_cn_ref": "命运－英雄 邪虐魔侠",
+      "id": "destiny-hero-double-dude",
+      "name_en": "Destiny HERO - Double Dude",
+      "name_cn_ref": "命运英雄 双身人",
       "category": "Destiny HERO",
-      "card_types": "[怪兽|效果] 战士/暗\n[★6] 800/800",
-      "ygopro_cid": 6949,
+      "card_types": "[怪兽|效果] 战士/暗\n[★6] 1000/1000",
+      "ygopro_cid": 6754,
       "has_in_game_text": false
     },
     {
-      "id": "destiny-hero-plasma",
-      "name_en": "Destiny HERO - Plasma",
-      "name_cn_ref": "命运－英雄 血魔-D",
+      "id": "destiny-hero-departed",
+      "name_en": "Destiny HERO - Departed",
+      "name_cn_ref": "命运英雄 死逝人",
       "category": "Destiny HERO",
-      "card_types": "[怪兽|效果|特殊召唤] 战士/暗\n[★8] 1900/600",
-      "ygopro_cid": 7096,
+      "card_types": "[怪兽|效果] 战士/暗\n[★2] 1000/0",
+      "ygopro_cid": 7417,
       "has_in_game_text": false
     },
     {
-      "id": "elemental-hero-absolute-zero",
-      "name_en": "Elemental HERO Absolute Zero",
-      "name_cn_ref": "元素－英雄 绝对零度",
-      "category": "Elemental HERO",
-      "card_types": "[怪兽|效果|融合] 战士/水\n[★8] 2500/2000",
-      "ygopro_cid": 8129,
+      "id": "destiny-hero-captain-tenacious",
+      "name_en": "Destiny HERO - Captain Tenacious",
+      "name_cn_ref": "命运英雄 顽强人",
+      "category": "Destiny HERO",
+      "card_types": "[怪兽|效果] 战士/暗\n[★3] 800/800",
+      "ygopro_cid": 6659,
       "has_in_game_text": false
     },
     {
-      "id": "elemental-hero-air-neos",
-      "name_en": "Elemental HERO Air Neos",
-      "name_cn_ref": "元素英雄 天空新宇侠",
+      "id": "wake-up-your-elemental-hero",
+      "name_en": "Wake Up Your Elemental HERO",
+      "name_cn_ref": "唤醒你的元素－英雄",
       "category": "Elemental HERO",
-      "card_types": "[怪兽|效果|融合] 战士/风\n[★7] 2500/2000",
-      "ygopro_cid": 6989,
-      "has_in_game_text": false
-    },
-    {
-      "id": "elemental-hero-aqua-neos",
-      "name_en": "Elemental HERO Aqua Neos",
-      "name_cn_ref": "元素－英雄 水波新宇侠",
-      "category": "Elemental HERO",
-      "card_types": "[怪兽|效果|融合] 战士/水\n[★7] 2500/2000",
-      "ygopro_cid": 6766,
-      "has_in_game_text": false
-    },
-    {
-      "id": "elemental-hero-avian",
-      "name_en": "Elemental HERO Avian",
-      "name_cn_ref": "元素－英雄 羽毛人",
-      "category": "Elemental HERO",
-      "card_types": "[怪兽|通常] 战士/风\n[★3] 1000/1000",
-      "ygopro_cid": 6310,
-      "has_in_game_text": false
-    },
-    {
-      "id": "elemental-hero-bladedge",
-      "name_en": "Elemental HERO Bladedge",
-      "name_cn_ref": "元素－英雄 刀锋人",
-      "category": "Elemental HERO",
-      "card_types": "[怪兽|效果] 战士/地\n[★7] 2600/1800",
-      "ygopro_cid": 6477,
-      "has_in_game_text": false
-    },
-    {
-      "id": "elemental-hero-blazeman",
-      "name_en": "Elemental HERO Blazeman",
-      "name_cn_ref": "元素－英雄 烈焰人",
-      "category": "Elemental HERO",
-      "card_types": "[怪兽|效果] 战士/炎\n[★4] 1200/1800",
-      "ygopro_cid": 11419,
-      "has_in_game_text": false
-    },
-    {
-      "id": "elemental-hero-brave-neos",
-      "name_en": "Elemental HERO Brave Neos",
-      "name_cn_ref": "元素－英雄 勇猛新宇侠",
-      "category": "Elemental HERO",
-      "card_types": "[怪兽|效果|融合] 战士/光\n[★7] 2500/2000",
-      "ygopro_cid": 14112,
-      "has_in_game_text": false
-    },
-    {
-      "id": "elemental-hero-bubbleman",
-      "name_en": "Elemental HERO Bubbleman",
-      "name_cn_ref": "元素－英雄 泡沫人",
-      "category": "Elemental HERO",
-      "card_types": "[怪兽|效果] 战士/水\n[★4] 800/1200",
-      "ygopro_cid": 6393,
-      "has_in_game_text": false
-    },
-    {
-      "id": "elemental-hero-burstinatrix",
-      "name_en": "Elemental HERO Burstinatrix",
-      "name_cn_ref": "元素－英雄 爆炎女郎",
-      "category": "Elemental HERO",
-      "card_types": "[怪兽|通常] 战士/炎\n[★3] 1200/800",
-      "ygopro_cid": 6311,
-      "has_in_game_text": false
-    },
-    {
-      "id": "elemental-hero-captain-gold",
-      "name_en": "Elemental HERO Captain Gold",
-      "name_cn_ref": "元素－英雄 黄金队长",
-      "category": "Elemental HERO",
-      "card_types": "[怪兽|效果] 战士/光\n[★4] 2100/800",
-      "ygopro_cid": 7105,
-      "has_in_game_text": false
-    },
-    {
-      "id": "elemental-hero-chaos-neos",
-      "name_en": "Elemental HERO Chaos Neos",
-      "name_cn_ref": "元素英雄 混沌新宇侠",
-      "category": "Elemental HERO",
-      "card_types": "[怪兽|效果|融合] 战士/暗\n[★9] 3000/2500",
-      "ygopro_cid": 7275,
-      "has_in_game_text": false
-    },
-    {
-      "id": "elemental-hero-clayman",
-      "name_en": "Elemental HERO Clayman",
-      "name_cn_ref": "元素－英雄 黏土人",
-      "category": "Elemental HERO",
-      "card_types": "[怪兽|通常] 战士/地\n[★4] 800/2000",
-      "ygopro_cid": 6312,
-      "has_in_game_text": false
-    },
-    {
-      "id": "elemental-hero-core",
-      "name_en": "Elemental HERO Core",
-      "name_cn_ref": "元素英雄 地核侠",
-      "category": "Elemental HERO",
-      "card_types": "[怪兽|效果|融合] 战士/地\n[★9] 2700/2200",
-      "ygopro_cid": 11314,
-      "has_in_game_text": false
-    },
-    {
-      "id": "elemental-hero-cosmo-neos",
-      "name_en": "Elemental HERO Cosmo Neos",
-      "name_cn_ref": "元素－英雄 宇宙新宇侠",
-      "category": "Elemental HERO",
-      "card_types": "[怪兽|效果|融合] 战士/光\n[★11] 3500/3000",
-      "ygopro_cid": 14113,
-      "has_in_game_text": false
-    },
-    {
-      "id": "elemental-hero-dark-neos",
-      "name_en": "Elemental HERO Dark Neos",
-      "name_cn_ref": "元素－英雄 漆黑新宇侠",
-      "category": "Elemental HERO",
-      "card_types": "[怪兽|效果|融合] 战士/暗\n[★7] 2500/2000",
-      "ygopro_cid": 6765,
+      "card_types": "[怪兽|效果|融合] 战士/光\n[★10] 2500/2100",
+      "ygopro_cid": 17247,
       "has_in_game_text": false
     },
     {
@@ -446,30 +320,111 @@
       "has_in_game_text": false
     },
     {
-      "id": "elemental-hero-divine-neos",
-      "name_en": "Elemental HERO Divine Neos",
-      "name_cn_ref": "元素英雄 神·新宇侠",
+      "id": "elemental-hero-burstinatrix",
+      "name_en": "Elemental HERO Burstinatrix",
+      "name_cn_ref": "元素－英雄 爆炎女郎",
       "category": "Elemental HERO",
-      "card_types": "[怪兽|效果|融合] 战士/光\n[★12] 2500/2500",
-      "ygopro_cid": 7806,
+      "card_types": "[怪兽|通常] 战士/炎\n[★3] 1200/800",
+      "ygopro_cid": 6311,
       "has_in_game_text": false
     },
     {
-      "id": "elemental-hero-electrum",
-      "name_en": "Elemental HERO Electrum",
-      "name_cn_ref": "元素－英雄 万灵贤侠",
+      "id": "elemental-hero-phoenix-enforcer",
+      "name_en": "Elemental HERO Phoenix Enforcer",
+      "name_cn_ref": "元素－英雄 不死鸟魔侠",
       "category": "Elemental HERO",
-      "card_types": "[怪兽|效果|融合] 战士/光\n[★10] 2900/2600",
-      "ygopro_cid": 6639,
+      "card_types": "[怪兽|效果|融合] 战士/炎\n[★6] 2100/1200",
+      "ygopro_cid": 6655,
       "has_in_game_text": false
     },
     {
-      "id": "elemental-hero-escuridao",
-      "name_en": "Elemental HERO Escuridao",
-      "name_cn_ref": "元素－英雄 幽冥",
+      "id": "elemental-hero-neos-alius",
+      "name_en": "Elemental HERO Neos Alius",
+      "name_cn_ref": "元素－英雄 次新宇侠",
       "category": "Elemental HERO",
-      "card_types": "[怪兽|效果|融合] 战士/暗\n[★8] 2500/2000",
-      "ygopro_cid": 9838,
+      "card_types": "[怪兽|效果|二重] 战士/光\n[★4] 1900/1300",
+      "ygopro_cid": 7195,
+      "has_in_game_text": false
+    },
+    {
+      "id": "elemental-hero-grand-neos",
+      "name_en": "Elemental HERO Grand Neos",
+      "name_cn_ref": "元素－英雄 大地新宇侠",
+      "category": "Elemental HERO",
+      "card_types": "[怪兽|效果|融合] 战士/地\n[★7] 2500/2000",
+      "ygopro_cid": 6990,
+      "has_in_game_text": false
+    },
+    {
+      "id": "elemental-hero-great-tornado",
+      "name_en": "Elemental HERO Great Tornado",
+      "name_cn_ref": "元素－英雄 大龙卷",
+      "category": "Elemental HERO",
+      "card_types": "[怪兽|效果|融合] 战士/风\n[★8] 2800/2200",
+      "ygopro_cid": 8592,
+      "has_in_game_text": false
+    },
+    {
+      "id": "elemental-hero-bladedge",
+      "name_en": "Elemental HERO Bladedge",
+      "name_cn_ref": "元素－英雄 刀锋人",
+      "category": "Elemental HERO",
+      "card_types": "[怪兽|效果] 战士/地\n[★7] 2600/1800",
+      "ygopro_cid": 6477,
+      "has_in_game_text": false
+    },
+    {
+      "id": "elemental-hero-terra-firma",
+      "name_en": "Elemental HERO Terra Firma",
+      "name_cn_ref": "元素－英雄 地球",
+      "category": "Elemental HERO",
+      "card_types": "[怪兽|效果|融合] 战士/地\n[★8] 2500/2000",
+      "ygopro_cid": 6731,
+      "has_in_game_text": false
+    },
+    {
+      "id": "elemental-hero-voltic",
+      "name_en": "Elemental HERO Voltic",
+      "name_cn_ref": "元素－英雄 伏特",
+      "category": "Elemental HERO",
+      "card_types": "[怪兽|效果] 雷/光\n[★4] 1000/1500",
+      "ygopro_cid": 7058,
+      "has_in_game_text": false
+    },
+    {
+      "id": "elemental-hero-gaia",
+      "name_en": "Elemental HERO Gaia",
+      "name_cn_ref": "元素－英雄 盖亚",
+      "category": "Elemental HERO",
+      "card_types": "[怪兽|效果|融合] 战士/地\n[★6] 2200/2600",
+      "ygopro_cid": 8122,
+      "has_in_game_text": false
+    },
+    {
+      "id": "elemental-hero-solid-soldier",
+      "name_en": "Elemental HERO Solid Soldier",
+      "name_cn_ref": "元素－英雄 固态人",
+      "category": "Elemental HERO",
+      "card_types": "[怪兽|效果] 战士/地\n[★4] 1300/1100",
+      "ygopro_cid": 13638,
+      "has_in_game_text": false
+    },
+    {
+      "id": "elemental-hero-ocean",
+      "name_en": "Elemental HERO Ocean",
+      "name_cn_ref": "元素－英雄 海洋人",
+      "category": "Elemental HERO",
+      "card_types": "[怪兽|效果] 战士/水\n[★4] 1500/1200",
+      "ygopro_cid": 6733,
+      "has_in_game_text": false
+    },
+    {
+      "id": "elemental-hero-captain-gold",
+      "name_en": "Elemental HERO Captain Gold",
+      "name_cn_ref": "元素－英雄 黄金队长",
+      "category": "Elemental HERO",
+      "card_types": "[怪兽|效果] 战士/光\n[★4] 2100/800",
+      "ygopro_cid": 7105,
       "has_in_game_text": false
     },
     {
@@ -491,462 +446,12 @@
       "has_in_game_text": false
     },
     {
-      "id": "elemental-hero-flare-neos",
-      "name_en": "Elemental HERO Flare Neos",
-      "name_cn_ref": "元素英雄 火焰新宇侠",
+      "id": "elemental-hero-absolute-zero",
+      "name_en": "Elemental HERO Absolute Zero",
+      "name_cn_ref": "元素－英雄 绝对零度",
       "category": "Elemental HERO",
-      "card_types": "[怪兽|效果|融合] 战士/炎\n[★7] 2500/2000",
-      "ygopro_cid": 6767,
-      "has_in_game_text": false
-    },
-    {
-      "id": "elemental-hero-flash",
-      "name_en": "Elemental HERO Flash",
-      "name_cn_ref": "元素英雄 电闪侠",
-      "category": "Elemental HERO",
-      "card_types": "[怪兽|效果] 战士/光\n[★4] 1100/1600",
-      "ygopro_cid": 8543,
-      "has_in_game_text": false
-    },
-    {
-      "id": "elemental-hero-gaia",
-      "name_en": "Elemental HERO Gaia",
-      "name_cn_ref": "元素－英雄 盖亚",
-      "category": "Elemental HERO",
-      "card_types": "[怪兽|效果|融合] 战士/地\n[★6] 2200/2600",
-      "ygopro_cid": 8122,
-      "has_in_game_text": false
-    },
-    {
-      "id": "elemental-hero-glow-neos",
-      "name_en": "Elemental HERO Glow Neos",
-      "name_cn_ref": "元素英雄 光辉新宇侠",
-      "category": "Elemental HERO",
-      "card_types": "[怪兽|效果|融合] 战士/光\n[★7] 2500/2000",
-      "ygopro_cid": 6988,
-      "has_in_game_text": false
-    },
-    {
-      "id": "elemental-hero-grand-neos",
-      "name_en": "Elemental HERO Grand Neos",
-      "name_cn_ref": "元素－英雄 大地新宇侠",
-      "category": "Elemental HERO",
-      "card_types": "[怪兽|效果|融合] 战士/地\n[★7] 2500/2000",
-      "ygopro_cid": 6990,
-      "has_in_game_text": false
-    },
-    {
-      "id": "elemental-hero-grandmerge",
-      "name_en": "Elemental HERO Grandmerge",
-      "name_cn_ref": "元素－英雄 统合人",
-      "category": "Elemental HERO",
-      "card_types": "[怪兽|效果|融合] 战士/光\n[★6] 0/0",
-      "ygopro_cid": 14216,
-      "has_in_game_text": false
-    },
-    {
-      "id": "elemental-hero-great-tornado",
-      "name_en": "Elemental HERO Great Tornado",
-      "name_cn_ref": "元素－英雄 大龙卷",
-      "category": "Elemental HERO",
-      "card_types": "[怪兽|效果|融合] 战士/风\n[★8] 2800/2200",
-      "ygopro_cid": 8592,
-      "has_in_game_text": false
-    },
-    {
-      "id": "elemental-hero-heat",
-      "name_en": "Elemental HERO Heat",
-      "name_cn_ref": "元素英雄 炽热侠",
-      "category": "Elemental HERO",
-      "card_types": "[怪兽|效果] 炎/炎\n[★4] 1600/1200",
-      "ygopro_cid": 6927,
-      "has_in_game_text": false
-    },
-    {
-      "id": "elemental-hero-honest-neos",
-      "name_en": "Elemental HERO Honest Neos",
-      "name_cn_ref": "元素－英雄 真诚新宇侠",
-      "category": "Elemental HERO",
-      "card_types": "[怪兽|效果] 战士/光\n[★7] 2500/2000",
-      "ygopro_cid": 12901,
-      "has_in_game_text": false
-    },
-    {
-      "id": "elemental-hero-ice-edge",
-      "name_en": "Elemental HERO Ice Edge",
-      "name_cn_ref": "元素英雄 冰棱侠",
-      "category": "Elemental HERO",
-      "card_types": "[怪兽|效果] 战士/水\n[★3] 800/900",
-      "ygopro_cid": 8126,
-      "has_in_game_text": false
-    },
-    {
-      "id": "elemental-hero-inferno",
-      "name_en": "Elemental HERO Inferno",
-      "name_cn_ref": "元素英雄 爆裂火焰侠",
-      "category": "Elemental HERO",
-      "card_types": "[怪兽|效果|融合] 炎/炎\n[★8] 2300/1600",
-      "ygopro_cid": 7026,
-      "has_in_game_text": false
-    },
-    {
-      "id": "elemental-hero-knospe",
-      "name_en": "Elemental HERO Knospe",
-      "name_cn_ref": "元素英雄 小花蕾",
-      "category": "Elemental HERO",
-      "card_types": "[怪兽|效果] 植物/地\n[★3] 600/1000",
-      "ygopro_cid": 6863,
-      "has_in_game_text": false
-    },
-    {
-      "id": "elemental-hero-lady-heat",
-      "name_en": "Elemental HERO Lady Heat",
-      "name_cn_ref": "元素英雄 火焰女郎",
-      "category": "Elemental HERO",
-      "card_types": "[怪兽|效果] 炎/炎\n[★4] 1300/1000",
-      "ygopro_cid": 7024,
-      "has_in_game_text": false
-    },
-    {
-      "id": "elemental-hero-liquid-soldier",
-      "name_en": "Elemental HERO Liquid Soldier",
-      "name_cn_ref": "元素－英雄 液态人",
-      "category": "Elemental HERO",
-      "card_types": "[怪兽|效果] 战士/水\n[★4] 1400/1300",
-      "ygopro_cid": 14911,
-      "has_in_game_text": false
-    },
-    {
-      "id": "elemental-hero-magma-neos",
-      "name_en": "Elemental HERO Magma Neos",
-      "name_cn_ref": "元素英雄 熔岩新宇侠",
-      "category": "Elemental HERO",
-      "card_types": "[怪兽|效果|融合] 战士/炎\n[★9] 3000/2500",
-      "ygopro_cid": 7177,
-      "has_in_game_text": false
-    },
-    {
-      "id": "elemental-hero-marine-neos",
-      "name_en": "Elemental HERO Marine Neos",
-      "name_cn_ref": "元素英雄 海洋新宇侠",
-      "category": "Elemental HERO",
-      "card_types": "[怪兽|效果|融合] 战士/水\n[★8] 2800/2300",
-      "ygopro_cid": 7175,
-      "has_in_game_text": false
-    },
-    {
-      "id": "elemental-hero-mariner",
-      "name_en": "Elemental HERO Mariner",
-      "name_cn_ref": "元素英雄 水手侠",
-      "category": "Elemental HERO",
-      "card_types": "[怪兽|效果|融合] 战士/水\n[★5] 1400/1000",
-      "ygopro_cid": 6657,
-      "has_in_game_text": false
-    },
-    {
-      "id": "elemental-hero-mudballman",
-      "name_en": "Elemental HERO Mudballman",
-      "name_cn_ref": "元素英雄 泥球侠",
-      "category": "Elemental HERO",
-      "card_types": "[怪兽|效果|融合] 战士/地\n[★6] 1900/3000",
-      "ygopro_cid": 6529,
-      "has_in_game_text": false
-    },
-    {
-      "id": "elemental-hero-nebula-neos",
-      "name_en": "Elemental HERO Nebula Neos",
-      "name_cn_ref": "元素－英雄 星云新宇侠",
-      "category": "Elemental HERO",
-      "card_types": "[怪兽|效果|融合] 战士/地\n[★9] 3000/2500",
-      "ygopro_cid": 13867,
-      "has_in_game_text": false
-    },
-    {
-      "id": "elemental-hero-necroid-shaman",
-      "name_en": "Elemental HERO Necroid Shaman",
-      "name_cn_ref": "元素英雄 死灵萨满",
-      "category": "Elemental HERO",
-      "card_types": "[怪兽|效果|融合] 战士/暗\n[★6] 1900/1800",
-      "ygopro_cid": 6644,
-      "has_in_game_text": false
-    },
-    {
-      "id": "elemental-hero-necroshade",
-      "name_en": "Elemental HERO Necroshade",
-      "name_cn_ref": "元素－英雄 死灵暗黑人",
-      "category": "Elemental HERO",
-      "card_types": "[怪兽|效果] 战士/暗\n[★5] 1600/1800",
-      "ygopro_cid": 6527,
-      "has_in_game_text": false
-    },
-    {
-      "id": "elemental-hero-neo-bubbleman",
-      "name_en": "Elemental HERO Neo Bubbleman",
-      "name_cn_ref": "元素英雄 新水泡侠",
-      "category": "Elemental HERO",
-      "card_types": "[怪兽|效果|特殊召唤] 战士/水\n[★4] 800/1200",
-      "ygopro_cid": 6566,
-      "has_in_game_text": false
-    },
-    {
-      "id": "elemental-hero-neos",
-      "name_en": "Elemental HERO Neos",
-      "name_cn_ref": "元素－英雄 新宇侠",
-      "category": "Elemental HERO",
-      "card_types": "[怪兽|通常] 战士/光\n[★7] 2500/2000",
-      "ygopro_cid": 6653,
-      "has_in_game_text": false
-    },
-    {
-      "id": "elemental-hero-neos-alius",
-      "name_en": "Elemental HERO Neos Alius",
-      "name_cn_ref": "元素－英雄 次新宇侠",
-      "category": "Elemental HERO",
-      "card_types": "[怪兽|效果|二重] 战士/光\n[★4] 1900/1300",
-      "ygopro_cid": 7195,
-      "has_in_game_text": false
-    },
-    {
-      "id": "elemental-hero-neos-kluger",
-      "name_en": "Elemental HERO Neos Kluger",
-      "name_cn_ref": "元素－英雄 新宇智者",
-      "category": "Elemental HERO",
-      "card_types": "[怪兽|效果|融合] 魔法师/光\n[★9] 3000/2500",
-      "ygopro_cid": 14954,
-      "has_in_game_text": false
-    },
-    {
-      "id": "elemental-hero-neos-knight",
-      "name_en": "Elemental HERO Neos Knight",
-      "name_cn_ref": "元素－英雄 新宇侠骑士",
-      "category": "Elemental HERO",
-      "card_types": "[怪兽|效果|融合] 战士/光\n[★7] 2500/1000",
-      "ygopro_cid": 8866,
-      "has_in_game_text": true
-    },
-    {
-      "id": "elemental-hero-nova-master",
-      "name_en": "Elemental HERO Nova Master",
-      "name_cn_ref": "元素－英雄 新星主宰者",
-      "category": "Elemental HERO",
-      "card_types": "[怪兽|效果|融合] 战士/炎\n[★8] 2600/2100",
-      "ygopro_cid": 9439,
-      "has_in_game_text": false
-    },
-    {
-      "id": "elemental-hero-ocean",
-      "name_en": "Elemental HERO Ocean",
-      "name_cn_ref": "元素－英雄 海洋人",
-      "category": "Elemental HERO",
-      "card_types": "[怪兽|效果] 战士/水\n[★4] 1500/1200",
-      "ygopro_cid": 6733,
-      "has_in_game_text": false
-    },
-    {
-      "id": "elemental-hero-phoenix-enforcer",
-      "name_en": "Elemental HERO Phoenix Enforcer",
-      "name_cn_ref": "元素－英雄 不死鸟魔侠",
-      "category": "Elemental HERO",
-      "card_types": "[怪兽|效果|融合] 战士/炎\n[★6] 2100/1200",
-      "ygopro_cid": 6655,
-      "has_in_game_text": false
-    },
-    {
-      "id": "elemental-hero-plasma-vice",
-      "name_en": "Elemental HERO Plasma Vice",
-      "name_cn_ref": "元素英雄 电离钳侠",
-      "category": "Elemental HERO",
-      "card_types": "[怪兽|效果|融合] 战士/地\n[★8] 2600/2300",
-      "ygopro_cid": 7252,
-      "has_in_game_text": false
-    },
-    {
-      "id": "elemental-hero-poison-rose",
-      "name_en": "Elemental HERO Poison Rose",
-      "name_cn_ref": "元素英雄 鲜花女郎",
-      "category": "Elemental HERO",
-      "card_types": "[怪兽|效果|特殊召唤] 植物/地\n[★6] 1900/2000",
-      "ygopro_cid": 6866,
-      "has_in_game_text": false
-    },
-    {
-      "id": "elemental-hero-prisma",
-      "name_en": "Elemental HERO Prisma",
-      "name_cn_ref": "元素－英雄 棱镜侠",
-      "category": "Elemental HERO",
-      "card_types": "[怪兽|效果] 战士/光\n[★4] 1700/1100",
-      "ygopro_cid": 7491,
-      "has_in_game_text": false
-    },
-    {
-      "id": "elemental-hero-rampart-blaster",
-      "name_en": "Elemental HERO Rampart Blaster",
-      "name_cn_ref": "元素英雄 铁壁炮手",
-      "category": "Elemental HERO",
-      "card_types": "[怪兽|效果|融合] 战士/地\n[★6] 2000/2500",
-      "ygopro_cid": 6486,
-      "has_in_game_text": false
-    },
-    {
-      "id": "elemental-hero-shadow-mist",
-      "name_en": "Elemental HERO Shadow Mist",
-      "name_cn_ref": "元素－英雄 影雾",
-      "category": "Elemental HERO",
-      "card_types": "[怪兽|效果] 战士/暗\n[★4] 1000/1500",
-      "ygopro_cid": 11308,
-      "has_in_game_text": false
-    },
-    {
-      "id": "elemental-hero-shining-flare-wingman",
-      "name_en": "Elemental HERO Shining Flare Wingman",
-      "name_cn_ref": "元素－英雄 闪耀光焰翼人",
-      "category": "Elemental HERO",
-      "card_types": "[怪兽|效果|融合] 战士/光\n[★8] 2500/2100",
-      "ygopro_cid": 6467,
-      "has_in_game_text": true
-    },
-    {
-      "id": "elemental-hero-shining-neos-wingman",
-      "name_en": "Elemental HERO Shining Neos Wingman",
-      "name_cn_ref": "元素－英雄 闪耀新宇翼人",
-      "category": "Elemental HERO",
-      "card_types": "[怪兽|效果|融合] 战士/光\n[★8] 3100/2500",
-      "ygopro_cid": 17443,
-      "has_in_game_text": false
-    },
-    {
-      "id": "elemental-hero-shining-phoenix-enforcer",
-      "name_en": "Elemental HERO Shining Phoenix Enforcer",
-      "name_cn_ref": "元素英雄 闪光凤凰人",
-      "category": "Elemental HERO",
-      "card_types": "[怪兽|效果|融合] 战士/炎\n[★8] 2500/2100",
-      "ygopro_cid": 6656,
-      "has_in_game_text": false
-    },
-    {
-      "id": "elemental-hero-solid-soldier",
-      "name_en": "Elemental HERO Solid Soldier",
-      "name_cn_ref": "元素－英雄 固态人",
-      "category": "Elemental HERO",
-      "card_types": "[怪兽|效果] 战士/地\n[★4] 1300/1100",
-      "ygopro_cid": 13638,
-      "has_in_game_text": false
-    },
-    {
-      "id": "elemental-hero-sparkman",
-      "name_en": "Elemental HERO Sparkman",
-      "name_cn_ref": "元素－英雄 闪光人",
-      "category": "Elemental HERO",
-      "card_types": "[怪兽|通常] 战士/光\n[★4] 1600/1400",
-      "ygopro_cid": 6313,
-      "has_in_game_text": false
-    },
-    {
-      "id": "elemental-hero-spirit-of-neos",
-      "name_en": "Elemental HERO Spirit of Neos",
-      "name_cn_ref": "元素－英雄 新宇侠之精灵",
-      "category": "Elemental HERO",
-      "card_types": "[怪兽|效果] 战士/光\n[★7] 2500/2000",
-      "ygopro_cid": 17403,
-      "has_in_game_text": false
-    },
-    {
-      "id": "elemental-hero-steam-healer",
-      "name_en": "Elemental HERO Steam Healer",
-      "name_cn_ref": "元素英雄 蒸汽医治者",
-      "category": "Elemental HERO",
-      "card_types": "[怪兽|效果|融合] 战士/水\n[★5] 1800/1000",
-      "ygopro_cid": 6535,
-      "has_in_game_text": false
-    },
-    {
-      "id": "elemental-hero-storm-neos",
-      "name_en": "Elemental HERO Storm Neos",
-      "name_cn_ref": "元素英雄 风暴新宇侠",
-      "category": "Elemental HERO",
-      "card_types": "[怪兽|效果|融合] 战士/风\n[★9] 3000/2500",
-      "ygopro_cid": 7442,
-      "has_in_game_text": false
-    },
-    {
-      "id": "elemental-hero-stratos",
-      "name_en": "Elemental HERO Stratos",
-      "name_cn_ref": "元素－英雄 大气人",
-      "category": "Elemental HERO",
-      "card_types": "[怪兽|效果] 战士/风\n[★4] 1800/300",
-      "ygopro_cid": 6784,
-      "has_in_game_text": false
-    },
-    {
-      "id": "elemental-hero-sunrise",
-      "name_en": "Elemental HERO Sunrise",
-      "name_cn_ref": "元素－英雄 日升侠",
-      "category": "Elemental HERO",
-      "card_types": "[怪兽|效果|融合] 战士/光\n[★7] 2500/1200",
-      "ygopro_cid": 14910,
-      "has_in_game_text": false
-    },
-    {
-      "id": "elemental-hero-tempest",
-      "name_en": "Elemental HERO Tempest",
-      "name_cn_ref": "元素英雄 暴风侠",
-      "category": "Elemental HERO",
-      "card_types": "[怪兽|效果|融合] 战士/风\n[★8] 2800/2800",
-      "ygopro_cid": 6487,
-      "has_in_game_text": false
-    },
-    {
-      "id": "elemental-hero-terra-firma",
-      "name_en": "Elemental HERO Terra Firma",
-      "name_cn_ref": "元素－英雄 地球",
-      "category": "Elemental HERO",
-      "card_types": "[怪兽|效果|融合] 战士/地\n[★8] 2500/2000",
-      "ygopro_cid": 6731,
-      "has_in_game_text": false
-    },
-    {
-      "id": "elemental-hero-the-shining",
-      "name_en": "Elemental HERO The Shining",
-      "name_cn_ref": "元素－英雄 闪耀",
-      "category": "Elemental HERO",
-      "card_types": "[怪兽|效果|融合] 战士/光\n[★8] 2600/2100",
-      "ygopro_cid": 8545,
-      "has_in_game_text": false
-    },
-    {
-      "id": "elemental-hero-thunder-giant",
-      "name_en": "Elemental HERO Thunder Giant",
-      "name_cn_ref": "元素－英雄 雷霆巨人",
-      "category": "Elemental HERO",
-      "card_types": "[怪兽|效果|融合] 战士/光\n[★6] 2400/1500",
-      "ygopro_cid": 6345,
-      "has_in_game_text": true
-    },
-    {
-      "id": "elemental-hero-thunder-giant-voltic-thunder",
-      "name_en": "Elemental HERO Thunder Giant - Voltic Thunder",
-      "name_cn_ref": "元素－英雄 雷霆巨人－雷霆漩涡",
-      "category": "Elemental HERO",
-      "card_types": "[怪兽|效果|融合] 战士/光\n[★6] 2400/1500",
-      "ygopro_cid": 21621,
-      "has_in_game_text": false
-    },
-    {
-      "id": "elemental-hero-voltic",
-      "name_en": "Elemental HERO Voltic",
-      "name_cn_ref": "元素－英雄 伏特",
-      "category": "Elemental HERO",
-      "card_types": "[怪兽|效果] 雷/光\n[★4] 1000/1500",
-      "ygopro_cid": 7058,
-      "has_in_game_text": false
-    },
-    {
-      "id": "elemental-hero-wild-wingman",
-      "name_en": "Elemental HERO Wild Wingman",
-      "name_cn_ref": "元素英雄 荒野翼侠",
-      "category": "Elemental HERO",
-      "card_types": "[怪兽|效果|融合] 战士/地\n[★8] 1900/2300",
-      "ygopro_cid": 6643,
+      "card_types": "[怪兽|效果|融合] 战士/水\n[★8] 2500/2000",
+      "ygopro_cid": 8129,
       "has_in_game_text": false
     },
     {
@@ -968,6 +473,78 @@
       "has_in_game_text": false
     },
     {
+      "id": "elemental-hero-thunder-giant",
+      "name_en": "Elemental HERO Thunder Giant",
+      "name_cn_ref": "元素－英雄 雷霆巨人",
+      "category": "Elemental HERO",
+      "card_types": "[怪兽|效果|融合] 战士/光\n[★6] 2400/1500",
+      "ygopro_cid": 6345,
+      "has_in_game_text": true
+    },
+    {
+      "id": "elemental-hero-thunder-giant-voltic-thunder",
+      "name_en": "Elemental HERO Thunder Giant - Voltic Thunder",
+      "name_cn_ref": "元素－英雄 雷霆巨人－雷霆漩涡",
+      "category": "Elemental HERO",
+      "card_types": "[怪兽|效果|融合] 战士/光\n[★6] 2400/1500",
+      "ygopro_cid": 21621,
+      "has_in_game_text": false
+    },
+    {
+      "id": "elemental-hero-prisma",
+      "name_en": "Elemental HERO Prisma",
+      "name_cn_ref": "元素－英雄 棱镜侠",
+      "category": "Elemental HERO",
+      "card_types": "[怪兽|效果] 战士/光\n[★4] 1700/1100",
+      "ygopro_cid": 7491,
+      "has_in_game_text": false
+    },
+    {
+      "id": "elemental-hero-blazeman",
+      "name_en": "Elemental HERO Blazeman",
+      "name_cn_ref": "元素－英雄 烈焰人",
+      "category": "Elemental HERO",
+      "card_types": "[怪兽|效果] 战士/炎\n[★4] 1200/1800",
+      "ygopro_cid": 11419,
+      "has_in_game_text": false
+    },
+    {
+      "id": "elemental-hero-clayman",
+      "name_en": "Elemental HERO Clayman",
+      "name_cn_ref": "元素－英雄 黏土人",
+      "category": "Elemental HERO",
+      "card_types": "[怪兽|通常] 战士/地\n[★4] 800/2000",
+      "ygopro_cid": 6312,
+      "has_in_game_text": false
+    },
+    {
+      "id": "elemental-hero-bubbleman",
+      "name_en": "Elemental HERO Bubbleman",
+      "name_cn_ref": "元素－英雄 泡沫人",
+      "category": "Elemental HERO",
+      "card_types": "[怪兽|效果] 战士/水\n[★4] 800/1200",
+      "ygopro_cid": 6393,
+      "has_in_game_text": false
+    },
+    {
+      "id": "elemental-hero-dark-neos",
+      "name_en": "Elemental HERO Dark Neos",
+      "name_cn_ref": "元素－英雄 漆黑新宇侠",
+      "category": "Elemental HERO",
+      "card_types": "[怪兽|效果|融合] 战士/暗\n[★7] 2500/2000",
+      "ygopro_cid": 6765,
+      "has_in_game_text": false
+    },
+    {
+      "id": "elemental-hero-sunrise",
+      "name_en": "Elemental HERO Sunrise",
+      "name_cn_ref": "元素－英雄 日升侠",
+      "category": "Elemental HERO",
+      "card_types": "[怪兽|效果|融合] 战士/光\n[★7] 2500/1200",
+      "ygopro_cid": 14910,
+      "has_in_game_text": false
+    },
+    {
       "id": "elemental-hero-woodsman",
       "name_en": "Elemental HERO Woodsman",
       "name_cn_ref": "元素－英雄 森林人",
@@ -977,48 +554,435 @@
       "has_in_game_text": false
     },
     {
-      "id": "wake-up-your-elemental-hero",
-      "name_en": "Wake Up Your Elemental HERO",
-      "name_cn_ref": "唤醒你的元素－英雄",
+      "id": "elemental-hero-sparkman",
+      "name_en": "Elemental HERO Sparkman",
+      "name_cn_ref": "元素－英雄 闪光人",
       "category": "Elemental HERO",
-      "card_types": "[怪兽|效果|融合] 战士/光\n[★10] 2500/2100",
-      "ygopro_cid": 17247,
+      "card_types": "[怪兽|通常] 战士/光\n[★4] 1600/1400",
+      "ygopro_cid": 6313,
       "has_in_game_text": false
     },
     {
-      "id": "evil-hero-adusted-gold",
-      "name_en": "Evil HERO Adusted Gold",
-      "name_cn_ref": "邪恶－英雄 黄金暗星",
-      "category": "Evil HERO",
-      "card_types": "[怪兽|效果] 恶魔/光\n[★4] 2100/800",
-      "ygopro_cid": 14587,
+      "id": "elemental-hero-the-shining",
+      "name_en": "Elemental HERO The Shining",
+      "name_cn_ref": "元素－英雄 闪耀",
+      "category": "Elemental HERO",
+      "card_types": "[怪兽|效果|融合] 战士/光\n[★8] 2600/2100",
+      "ygopro_cid": 8545,
       "has_in_game_text": false
     },
     {
-      "id": "evil-hero-dark-gaia",
-      "name_en": "Evil HERO Dark Gaia",
-      "name_cn_ref": "邪恶－英雄 黑暗盖亚",
-      "category": "Evil HERO",
-      "card_types": "[怪兽|效果|融合] 恶魔/地\n[★8] ?/0",
-      "ygopro_cid": 7261,
+      "id": "elemental-hero-shining-flare-wingman",
+      "name_en": "Elemental HERO Shining Flare Wingman",
+      "name_cn_ref": "元素－英雄 闪耀光焰翼人",
+      "category": "Elemental HERO",
+      "card_types": "[怪兽|效果|融合] 战士/光\n[★8] 2500/2100",
+      "ygopro_cid": 6467,
+      "has_in_game_text": true
+    },
+    {
+      "id": "elemental-hero-shining-neos-wingman",
+      "name_en": "Elemental HERO Shining Neos Wingman",
+      "name_cn_ref": "元素－英雄 闪耀新宇翼人",
+      "category": "Elemental HERO",
+      "card_types": "[怪兽|效果|融合] 战士/光\n[★8] 3100/2500",
+      "ygopro_cid": 17443,
       "has_in_game_text": false
     },
     {
-      "id": "evil-hero-darkest-knight",
-      "name_en": "Evil HERO Darkest Knight",
-      "name_cn_ref": "邪恶－英雄 黑暗骑士",
-      "category": "Evil HERO",
-      "card_types": "[怪兽|效果|融合] 恶魔/地\n[★8] 1600/0",
-      "ygopro_cid": 20770,
+      "id": "elemental-hero-aqua-neos",
+      "name_en": "Elemental HERO Aqua Neos",
+      "name_cn_ref": "元素－英雄 水波新宇侠",
+      "category": "Elemental HERO",
+      "card_types": "[怪兽|效果|融合] 战士/水\n[★7] 2500/2000",
+      "ygopro_cid": 6766,
       "has_in_game_text": false
     },
     {
-      "id": "evil-hero-dead-end-prison",
-      "name_en": "Evil HERO Dead-End Prison",
-      "name_cn_ref": "邪恶－英雄 死亡镜囚",
-      "category": "Evil HERO",
-      "card_types": "[怪兽|效果] 岩石/光\n[★4] 1700/1100",
-      "ygopro_cid": 20741,
+      "id": "elemental-hero-necroshade",
+      "name_en": "Elemental HERO Necroshade",
+      "name_cn_ref": "元素－英雄 死灵暗黑人",
+      "category": "Elemental HERO",
+      "card_types": "[怪兽|效果] 战士/暗\n[★5] 1600/1800",
+      "ygopro_cid": 6527,
+      "has_in_game_text": false
+    },
+    {
+      "id": "elemental-hero-stratos",
+      "name_en": "Elemental HERO Stratos",
+      "name_cn_ref": "元素－英雄 天空侠",
+      "category": "Elemental HERO",
+      "card_types": "[怪兽|效果] 战士/风\n[★4] 1800/300",
+      "ygopro_cid": 6784,
+      "has_in_game_text": false
+    },
+    {
+      "id": "elemental-hero-grandmerge",
+      "name_en": "Elemental HERO Grandmerge",
+      "name_cn_ref": "元素－英雄 统合人",
+      "category": "Elemental HERO",
+      "card_types": "[怪兽|效果|融合] 战士/光\n[★6] 0/0",
+      "ygopro_cid": 14216,
+      "has_in_game_text": false
+    },
+    {
+      "id": "elemental-hero-electrum",
+      "name_en": "Elemental HERO Electrum",
+      "name_cn_ref": "元素－英雄 万灵贤侠",
+      "category": "Elemental HERO",
+      "card_types": "[怪兽|效果|融合] 战士/光\n[★10] 2900/2600",
+      "ygopro_cid": 6639,
+      "has_in_game_text": false
+    },
+    {
+      "id": "elemental-hero-nova-master",
+      "name_en": "Elemental HERO Nova Master",
+      "name_cn_ref": "元素－英雄 新星主宰者",
+      "category": "Elemental HERO",
+      "card_types": "[怪兽|效果|融合] 战士/炎\n[★8] 2600/2100",
+      "ygopro_cid": 9439,
+      "has_in_game_text": false
+    },
+    {
+      "id": "elemental-hero-neos",
+      "name_en": "Elemental HERO Neos",
+      "name_cn_ref": "元素－英雄 新宇侠",
+      "category": "Elemental HERO",
+      "card_types": "[怪兽|通常] 战士/光\n[★7] 2500/2000",
+      "ygopro_cid": 6653,
+      "has_in_game_text": false
+    },
+    {
+      "id": "elemental-hero-neos-knight",
+      "name_en": "Elemental HERO Neos Knight",
+      "name_cn_ref": "元素－英雄 新宇侠骑士",
+      "category": "Elemental HERO",
+      "card_types": "[怪兽|效果|融合] 战士/光\n[★7] 2500/1000",
+      "ygopro_cid": 8866,
+      "has_in_game_text": true
+    },
+    {
+      "id": "elemental-hero-spirit-of-neos",
+      "name_en": "Elemental HERO Spirit of Neos",
+      "name_cn_ref": "元素－英雄 新宇侠之精灵",
+      "category": "Elemental HERO",
+      "card_types": "[怪兽|效果] 战士/光\n[★7] 2500/2000",
+      "ygopro_cid": 17403,
+      "has_in_game_text": false
+    },
+    {
+      "id": "elemental-hero-neos-kluger",
+      "name_en": "Elemental HERO Neos Kluger",
+      "name_cn_ref": "元素－英雄 新宇智者",
+      "category": "Elemental HERO",
+      "card_types": "[怪兽|效果|融合] 魔法师/光\n[★9] 3000/2500",
+      "ygopro_cid": 14954,
+      "has_in_game_text": false
+    },
+    {
+      "id": "elemental-hero-nebula-neos",
+      "name_en": "Elemental HERO Nebula Neos",
+      "name_cn_ref": "元素－英雄 星云新宇侠",
+      "category": "Elemental HERO",
+      "card_types": "[怪兽|效果|融合] 战士/地\n[★9] 3000/2500",
+      "ygopro_cid": 13867,
+      "has_in_game_text": false
+    },
+    {
+      "id": "elemental-hero-liquid-soldier",
+      "name_en": "Elemental HERO Liquid Soldier",
+      "name_cn_ref": "元素－英雄 液态人",
+      "category": "Elemental HERO",
+      "card_types": "[怪兽|效果] 战士/水\n[★4] 1400/1300",
+      "ygopro_cid": 14911,
+      "has_in_game_text": false
+    },
+    {
+      "id": "elemental-hero-shadow-mist",
+      "name_en": "Elemental HERO Shadow Mist",
+      "name_cn_ref": "元素－英雄 影雾",
+      "category": "Elemental HERO",
+      "card_types": "[怪兽|效果] 战士/暗\n[★4] 1000/1500",
+      "ygopro_cid": 11308,
+      "has_in_game_text": false
+    },
+    {
+      "id": "elemental-hero-brave-neos",
+      "name_en": "Elemental HERO Brave Neos",
+      "name_cn_ref": "元素－英雄 勇猛新宇侠",
+      "category": "Elemental HERO",
+      "card_types": "[怪兽|效果|融合] 战士/光\n[★7] 2500/2000",
+      "ygopro_cid": 14112,
+      "has_in_game_text": false
+    },
+    {
+      "id": "elemental-hero-escuridao",
+      "name_en": "Elemental HERO Escuridao",
+      "name_cn_ref": "元素－英雄 幽冥",
+      "category": "Elemental HERO",
+      "card_types": "[怪兽|效果|融合] 战士/暗\n[★8] 2500/2000",
+      "ygopro_cid": 9838,
+      "has_in_game_text": false
+    },
+    {
+      "id": "elemental-hero-cosmo-neos",
+      "name_en": "Elemental HERO Cosmo Neos",
+      "name_cn_ref": "元素－英雄 宇宙新宇侠",
+      "category": "Elemental HERO",
+      "card_types": "[怪兽|效果|融合] 战士/光\n[★11] 3500/3000",
+      "ygopro_cid": 14113,
+      "has_in_game_text": false
+    },
+    {
+      "id": "elemental-hero-avian",
+      "name_en": "Elemental HERO Avian",
+      "name_cn_ref": "元素－英雄 羽毛人",
+      "category": "Elemental HERO",
+      "card_types": "[怪兽|通常] 战士/风\n[★3] 1000/1000",
+      "ygopro_cid": 6310,
+      "has_in_game_text": false
+    },
+    {
+      "id": "elemental-hero-honest-neos",
+      "name_en": "Elemental HERO Honest Neos",
+      "name_cn_ref": "元素－英雄 真诚新宇侠",
+      "category": "Elemental HERO",
+      "card_types": "[怪兽|效果] 战士/光\n[★7] 2500/2000",
+      "ygopro_cid": 12901,
+      "has_in_game_text": false
+    },
+    {
+      "id": "elemental-hero-tempest",
+      "name_en": "Elemental HERO Tempest",
+      "name_cn_ref": "元素英雄 暴风侠",
+      "category": "Elemental HERO",
+      "card_types": "[怪兽|效果|融合] 战士/风\n[★8] 2800/2800",
+      "ygopro_cid": 6487,
+      "has_in_game_text": false
+    },
+    {
+      "id": "elemental-hero-inferno",
+      "name_en": "Elemental HERO Inferno",
+      "name_cn_ref": "元素英雄 爆裂火焰侠",
+      "category": "Elemental HERO",
+      "card_types": "[怪兽|效果|融合] 炎/炎\n[★8] 2300/1600",
+      "ygopro_cid": 7026,
+      "has_in_game_text": false
+    },
+    {
+      "id": "elemental-hero-ice-edge",
+      "name_en": "Elemental HERO Ice Edge",
+      "name_cn_ref": "元素英雄 冰棱侠",
+      "category": "Elemental HERO",
+      "card_types": "[怪兽|效果] 战士/水\n[★3] 800/900",
+      "ygopro_cid": 8126,
+      "has_in_game_text": false
+    },
+    {
+      "id": "elemental-hero-heat",
+      "name_en": "Elemental HERO Heat",
+      "name_cn_ref": "元素英雄 炽热侠",
+      "category": "Elemental HERO",
+      "card_types": "[怪兽|效果] 炎/炎\n[★4] 1600/1200",
+      "ygopro_cid": 6927,
+      "has_in_game_text": false
+    },
+    {
+      "id": "elemental-hero-core",
+      "name_en": "Elemental HERO Core",
+      "name_cn_ref": "元素英雄 地核侠",
+      "category": "Elemental HERO",
+      "card_types": "[怪兽|效果|融合] 战士/地\n[★9] 2700/2200",
+      "ygopro_cid": 11314,
+      "has_in_game_text": false
+    },
+    {
+      "id": "elemental-hero-plasma-vice",
+      "name_en": "Elemental HERO Plasma Vice",
+      "name_cn_ref": "元素英雄 电离钳侠",
+      "category": "Elemental HERO",
+      "card_types": "[怪兽|效果|融合] 战士/地\n[★8] 2600/2300",
+      "ygopro_cid": 7252,
+      "has_in_game_text": false
+    },
+    {
+      "id": "elemental-hero-flash",
+      "name_en": "Elemental HERO Flash",
+      "name_cn_ref": "元素英雄 电闪侠",
+      "category": "Elemental HERO",
+      "card_types": "[怪兽|效果] 战士/光\n[★4] 1100/1600",
+      "ygopro_cid": 8543,
+      "has_in_game_text": false
+    },
+    {
+      "id": "elemental-hero-storm-neos",
+      "name_en": "Elemental HERO Storm Neos",
+      "name_cn_ref": "元素英雄 风暴新宇侠",
+      "category": "Elemental HERO",
+      "card_types": "[怪兽|效果|融合] 战士/风\n[★9] 3000/2500",
+      "ygopro_cid": 7442,
+      "has_in_game_text": false
+    },
+    {
+      "id": "elemental-hero-glow-neos",
+      "name_en": "Elemental HERO Glow Neos",
+      "name_cn_ref": "元素英雄 光辉新宇侠",
+      "category": "Elemental HERO",
+      "card_types": "[怪兽|效果|融合] 战士/光\n[★7] 2500/2000",
+      "ygopro_cid": 6988,
+      "has_in_game_text": false
+    },
+    {
+      "id": "elemental-hero-marine-neos",
+      "name_en": "Elemental HERO Marine Neos",
+      "name_cn_ref": "元素英雄 海洋新宇侠",
+      "category": "Elemental HERO",
+      "card_types": "[怪兽|效果|融合] 战士/水\n[★8] 2800/2300",
+      "ygopro_cid": 7175,
+      "has_in_game_text": false
+    },
+    {
+      "id": "elemental-hero-wild-wingman",
+      "name_en": "Elemental HERO Wild Wingman",
+      "name_cn_ref": "元素英雄 荒野翼侠",
+      "category": "Elemental HERO",
+      "card_types": "[怪兽|效果|融合] 战士/地\n[★8] 1900/2300",
+      "ygopro_cid": 6643,
+      "has_in_game_text": false
+    },
+    {
+      "id": "elemental-hero-chaos-neos",
+      "name_en": "Elemental HERO Chaos Neos",
+      "name_cn_ref": "元素英雄 混沌新宇侠",
+      "category": "Elemental HERO",
+      "card_types": "[怪兽|效果|融合] 战士/暗\n[★9] 3000/2500",
+      "ygopro_cid": 7275,
+      "has_in_game_text": false
+    },
+    {
+      "id": "elemental-hero-lady-heat",
+      "name_en": "Elemental HERO Lady Heat",
+      "name_cn_ref": "元素英雄 火焰女郎",
+      "category": "Elemental HERO",
+      "card_types": "[怪兽|效果] 炎/炎\n[★4] 1300/1000",
+      "ygopro_cid": 7024,
+      "has_in_game_text": false
+    },
+    {
+      "id": "elemental-hero-flare-neos",
+      "name_en": "Elemental HERO Flare Neos",
+      "name_cn_ref": "元素英雄 火焰新宇侠",
+      "category": "Elemental HERO",
+      "card_types": "[怪兽|效果|融合] 战士/炎\n[★7] 2500/2000",
+      "ygopro_cid": 6767,
+      "has_in_game_text": false
+    },
+    {
+      "id": "elemental-hero-mudballman",
+      "name_en": "Elemental HERO Mudballman",
+      "name_cn_ref": "元素英雄 泥球侠",
+      "category": "Elemental HERO",
+      "card_types": "[怪兽|效果|融合] 战士/地\n[★6] 1900/3000",
+      "ygopro_cid": 6529,
+      "has_in_game_text": false
+    },
+    {
+      "id": "elemental-hero-magma-neos",
+      "name_en": "Elemental HERO Magma Neos",
+      "name_cn_ref": "元素英雄 熔岩新宇侠",
+      "category": "Elemental HERO",
+      "card_types": "[怪兽|效果|融合] 战士/炎\n[★9] 3000/2500",
+      "ygopro_cid": 7177,
+      "has_in_game_text": false
+    },
+    {
+      "id": "elemental-hero-shining-phoenix-enforcer",
+      "name_en": "Elemental HERO Shining Phoenix Enforcer",
+      "name_cn_ref": "元素英雄 闪光凤凰人",
+      "category": "Elemental HERO",
+      "card_types": "[怪兽|效果|融合] 战士/炎\n[★8] 2500/2100",
+      "ygopro_cid": 6656,
+      "has_in_game_text": false
+    },
+    {
+      "id": "elemental-hero-divine-neos",
+      "name_en": "Elemental HERO Divine Neos",
+      "name_cn_ref": "元素英雄 神·新宇侠",
+      "category": "Elemental HERO",
+      "card_types": "[怪兽|效果|融合] 战士/光\n[★12] 2500/2500",
+      "ygopro_cid": 7806,
+      "has_in_game_text": false
+    },
+    {
+      "id": "elemental-hero-mariner",
+      "name_en": "Elemental HERO Mariner",
+      "name_cn_ref": "元素英雄 水手侠",
+      "category": "Elemental HERO",
+      "card_types": "[怪兽|效果|融合] 战士/水\n[★5] 1400/1000",
+      "ygopro_cid": 6657,
+      "has_in_game_text": false
+    },
+    {
+      "id": "elemental-hero-necroid-shaman",
+      "name_en": "Elemental HERO Necroid Shaman",
+      "name_cn_ref": "元素英雄 死灵萨满",
+      "category": "Elemental HERO",
+      "card_types": "[怪兽|效果|融合] 战士/暗\n[★6] 1900/1800",
+      "ygopro_cid": 6644,
+      "has_in_game_text": false
+    },
+    {
+      "id": "elemental-hero-air-neos",
+      "name_en": "Elemental HERO Air Neos",
+      "name_cn_ref": "元素英雄 天空新宇侠",
+      "category": "Elemental HERO",
+      "card_types": "[怪兽|效果|融合] 战士/风\n[★7] 2500/2000",
+      "ygopro_cid": 6989,
+      "has_in_game_text": false
+    },
+    {
+      "id": "elemental-hero-rampart-blaster",
+      "name_en": "Elemental HERO Rampart Blaster",
+      "name_cn_ref": "元素英雄 铁壁炮手",
+      "category": "Elemental HERO",
+      "card_types": "[怪兽|效果|融合] 战士/地\n[★6] 2000/2500",
+      "ygopro_cid": 6486,
+      "has_in_game_text": false
+    },
+    {
+      "id": "elemental-hero-poison-rose",
+      "name_en": "Elemental HERO Poison Rose",
+      "name_cn_ref": "元素英雄 鲜花女郎",
+      "category": "Elemental HERO",
+      "card_types": "[怪兽|效果|特殊召唤] 植物/地\n[★6] 1900/2000",
+      "ygopro_cid": 6866,
+      "has_in_game_text": false
+    },
+    {
+      "id": "elemental-hero-knospe",
+      "name_en": "Elemental HERO Knospe",
+      "name_cn_ref": "元素英雄 小花蕾",
+      "category": "Elemental HERO",
+      "card_types": "[怪兽|效果] 植物/地\n[★3] 600/1000",
+      "ygopro_cid": 6863,
+      "has_in_game_text": false
+    },
+    {
+      "id": "elemental-hero-neo-bubbleman",
+      "name_en": "Elemental HERO Neo Bubbleman",
+      "name_cn_ref": "元素英雄 新水泡侠",
+      "category": "Elemental HERO",
+      "card_types": "[怪兽|效果|特殊召唤] 战士/水\n[★4] 800/1200",
+      "ygopro_cid": 6566,
+      "has_in_game_text": false
+    },
+    {
+      "id": "elemental-hero-steam-healer",
+      "name_en": "Elemental HERO Steam Healer",
+      "name_cn_ref": "元素英雄 蒸汽医治者",
+      "category": "Elemental HERO",
+      "card_types": "[怪兽|效果|融合] 战士/水\n[★5] 1800/1000",
+      "ygopro_cid": 6535,
       "has_in_game_text": false
     },
     {
@@ -1031,15 +995,6 @@
       "has_in_game_text": false
     },
     {
-      "id": "evil-hero-infernal-prodigy",
-      "name_en": "Evil HERO Infernal Prodigy",
-      "name_cn_ref": "邪恶－英雄 地狱顽童",
-      "category": "Evil HERO",
-      "card_types": "[怪兽|效果] 恶魔/暗\n[★2] 300/600",
-      "ygopro_cid": 7376,
-      "has_in_game_text": false
-    },
-    {
       "id": "evil-hero-infernal-rider",
       "name_en": "Evil HERO Infernal Rider",
       "name_cn_ref": "邪恶－英雄 地狱骑士",
@@ -1049,84 +1004,12 @@
       "has_in_game_text": false
     },
     {
-      "id": "evil-hero-infernal-sniper",
-      "name_en": "Evil HERO Infernal Sniper",
-      "name_cn_ref": "邪心英雄 地狱狙魔",
+      "id": "evil-hero-infernal-prodigy",
+      "name_en": "Evil HERO Infernal Prodigy",
+      "name_cn_ref": "邪恶－英雄 地狱顽童",
       "category": "Evil HERO",
-      "card_types": "[怪兽|效果|融合] 恶魔/炎\n[★6] 2000/2500",
-      "ygopro_cid": 7379,
-      "has_in_game_text": false
-    },
-    {
-      "id": "evil-hero-inferno-wing",
-      "name_en": "Evil HERO Inferno Wing",
-      "name_cn_ref": "邪恶－英雄 业火之翼",
-      "category": "Evil HERO",
-      "card_types": "[怪兽|效果|融合] 恶魔/炎\n[★6] 2100/1200",
-      "ygopro_cid": 7257,
-      "has_in_game_text": false
-    },
-    {
-      "id": "evil-hero-inferno-wing-backfire",
-      "name_en": "Evil HERO Inferno Wing - Backfire",
-      "name_cn_ref": "邪恶－英雄 业火之翼－地狱逆火",
-      "category": "Evil HERO",
-      "card_types": "[怪兽|效果|融合] 恶魔/炎\n[★6] 2100/1200",
-      "ygopro_cid": 20769,
-      "has_in_game_text": false
-    },
-    {
-      "id": "evil-hero-lightning-golem",
-      "name_en": "Evil HERO Lightning Golem",
-      "name_cn_ref": "邪心英雄 闪电巨魔",
-      "category": "Evil HERO",
-      "card_types": "[怪兽|效果|融合] 恶魔/光\n[★6] 2400/1500",
-      "ygopro_cid": 7260,
-      "has_in_game_text": false
-    },
-    {
-      "id": "evil-hero-malicious-bane",
-      "name_en": "Evil HERO Malicious Bane",
-      "name_cn_ref": "邪恶－英雄 极恶亡魔",
-      "category": "Evil HERO",
-      "card_types": "[怪兽|效果|融合] 恶魔/暗\n[★8] 3000/3000",
-      "ygopro_cid": 14586,
-      "has_in_game_text": false
-    },
-    {
-      "id": "evil-hero-malicious-edge",
-      "name_en": "Evil HERO Malicious Edge",
-      "name_cn_ref": "邪恶－英雄 极恶刀缘",
-      "category": "Evil HERO",
-      "card_types": "[怪兽|效果] 恶魔/地\n[★7] 2600/1800",
-      "ygopro_cid": 7258,
-      "has_in_game_text": false
-    },
-    {
-      "id": "evil-hero-malicious-fiend",
-      "name_en": "Evil HERO Malicious Fiend",
-      "name_cn_ref": "邪恶－英雄 极恶邪魔",
-      "category": "Evil HERO",
-      "card_types": "[怪兽|效果|融合] 恶魔/炎\n[★8] 3500/2100",
-      "ygopro_cid": 7380,
-      "has_in_game_text": false
-    },
-    {
-      "id": "evil-hero-neos-lord",
-      "name_en": "Evil HERO Neos Lord",
-      "name_cn_ref": "邪恶－英雄 新宇霸主",
-      "category": "Evil HERO",
-      "card_types": "[怪兽|效果|融合] 恶魔/暗\n[★10] 2500/2000",
-      "ygopro_cid": 20768,
-      "has_in_game_text": false
-    },
-    {
-      "id": "evil-hero-sinister-necrom",
-      "name_en": "Evil HERO Sinister Necrom",
-      "name_cn_ref": "邪恶－英雄 恶兆死灵",
-      "category": "Evil HERO",
-      "card_types": "[怪兽|效果] 恶魔/暗\n[★5] 1600/1800",
-      "ygopro_cid": 14588,
+      "card_types": "[怪兽|效果] 恶魔/暗\n[★2] 300/600",
+      "ygopro_cid": 7376,
       "has_in_game_text": false
     },
     {
@@ -1148,6 +1031,114 @@
       "has_in_game_text": false
     },
     {
+      "id": "evil-hero-sinister-necrom",
+      "name_en": "Evil HERO Sinister Necrom",
+      "name_cn_ref": "邪恶－英雄 恶兆死灵",
+      "category": "Evil HERO",
+      "card_types": "[怪兽|效果] 恶魔/暗\n[★5] 1600/1800",
+      "ygopro_cid": 14588,
+      "has_in_game_text": false
+    },
+    {
+      "id": "evil-hero-dark-gaia",
+      "name_en": "Evil HERO Dark Gaia",
+      "name_cn_ref": "邪恶－英雄 黑暗盖亚",
+      "category": "Evil HERO",
+      "card_types": "[怪兽|效果|融合] 恶魔/地\n[★8] ?/0",
+      "ygopro_cid": 7261,
+      "has_in_game_text": false
+    },
+    {
+      "id": "evil-hero-darkest-knight",
+      "name_en": "Evil HERO Darkest Knight",
+      "name_cn_ref": "邪恶－英雄 黑暗骑士",
+      "category": "Evil HERO",
+      "card_types": "[怪兽|效果|融合] 恶魔/地\n[★8] 1600/0",
+      "ygopro_cid": 20770,
+      "has_in_game_text": false
+    },
+    {
+      "id": "evil-hero-adusted-gold",
+      "name_en": "Evil HERO Adusted Gold",
+      "name_cn_ref": "邪恶－英雄 黄金暗星",
+      "category": "Evil HERO",
+      "card_types": "[怪兽|效果] 恶魔/光\n[★4] 2100/800",
+      "ygopro_cid": 14587,
+      "has_in_game_text": false
+    },
+    {
+      "id": "evil-hero-malicious-edge",
+      "name_en": "Evil HERO Malicious Edge",
+      "name_cn_ref": "邪恶－英雄 极恶刀缘",
+      "category": "Evil HERO",
+      "card_types": "[怪兽|效果] 恶魔/地\n[★7] 2600/1800",
+      "ygopro_cid": 7258,
+      "has_in_game_text": false
+    },
+    {
+      "id": "evil-hero-malicious-bane",
+      "name_en": "Evil HERO Malicious Bane",
+      "name_cn_ref": "邪恶－英雄 极恶亡魔",
+      "category": "Evil HERO",
+      "card_types": "[怪兽|效果|融合] 恶魔/暗\n[★8] 3000/3000",
+      "ygopro_cid": 14586,
+      "has_in_game_text": false
+    },
+    {
+      "id": "evil-hero-malicious-fiend",
+      "name_en": "Evil HERO Malicious Fiend",
+      "name_cn_ref": "邪恶－英雄 极恶邪魔",
+      "category": "Evil HERO",
+      "card_types": "[怪兽|效果|融合] 恶魔/炎\n[★8] 3500/2100",
+      "ygopro_cid": 7380,
+      "has_in_game_text": false
+    },
+    {
+      "id": "evil-hero-dead-end-prison",
+      "name_en": "Evil HERO Dead-End Prison",
+      "name_cn_ref": "邪恶－英雄 死亡镜囚",
+      "category": "Evil HERO",
+      "card_types": "[怪兽|效果] 岩石/光\n[★4] 1700/1100",
+      "ygopro_cid": 20741,
+      "has_in_game_text": false
+    },
+    {
+      "id": "evil-hero-neos-lord",
+      "name_en": "Evil HERO Neos Lord",
+      "name_cn_ref": "邪恶－英雄 新宇霸主",
+      "category": "Evil HERO",
+      "card_types": "[怪兽|效果|融合] 恶魔/暗\n[★10] 2500/2000",
+      "ygopro_cid": 20768,
+      "has_in_game_text": false
+    },
+    {
+      "id": "evil-hero-inferno-wing",
+      "name_en": "Evil HERO Inferno Wing",
+      "name_cn_ref": "邪恶－英雄 业火之翼",
+      "category": "Evil HERO",
+      "card_types": "[怪兽|效果|融合] 恶魔/炎\n[★6] 2100/1200",
+      "ygopro_cid": 7257,
+      "has_in_game_text": false
+    },
+    {
+      "id": "evil-hero-inferno-wing-backfire",
+      "name_en": "Evil HERO Inferno Wing - Backfire",
+      "name_cn_ref": "邪恶－英雄 业火之翼－地狱逆火",
+      "category": "Evil HERO",
+      "card_types": "[怪兽|效果|融合] 恶魔/炎\n[★6] 2100/1200",
+      "ygopro_cid": 20769,
+      "has_in_game_text": false
+    },
+    {
+      "id": "evil-hero-infernal-sniper",
+      "name_en": "Evil HERO Infernal Sniper",
+      "name_cn_ref": "邪心英雄 地狱狙魔",
+      "category": "Evil HERO",
+      "card_types": "[怪兽|效果|融合] 恶魔/炎\n[★6] 2000/2500",
+      "ygopro_cid": 7379,
+      "has_in_game_text": false
+    },
+    {
       "id": "evil-hero-wild-cyclone",
       "name_en": "Evil HERO Wild Cyclone",
       "name_cn_ref": "邪心英雄 荒野风魔",
@@ -1157,12 +1148,57 @@
       "has_in_game_text": false
     },
     {
+      "id": "evil-hero-lightning-golem",
+      "name_en": "Evil HERO Lightning Golem",
+      "name_cn_ref": "邪心英雄 闪电巨魔",
+      "category": "Evil HERO",
+      "card_types": "[怪兽|效果|融合] 恶魔/光\n[★6] 2400/1500",
+      "ygopro_cid": 7260,
+      "has_in_game_text": false
+    },
+    {
       "id": "contrast-hero-chaos",
       "name_en": "Contrast HERO Chaos",
       "name_cn_ref": "对极－英雄 混沌",
       "category": "Extra HERO",
       "card_types": "[怪兽|效果|融合] 战士/暗\n[★9] 3000/2600",
       "ygopro_cid": 11310,
+      "has_in_game_text": false
+    },
+    {
+      "id": "xtra-hero-infernal-devicer",
+      "name_en": "Xtra HERO Infernal Devicer",
+      "name_cn_ref": "特异－英雄 地狱操控者",
+      "category": "Extra HERO",
+      "card_types": "[怪兽|效果|连接] 恶魔/暗\n[LINK-2] 1700/- [↙][↓]",
+      "ygopro_cid": 14936,
+      "has_in_game_text": false
+    },
+    {
+      "id": "xtra-hero-dread-decimator",
+      "name_en": "Xtra HERO Dread Decimator",
+      "name_cn_ref": "特异－英雄 恐惧破坏者",
+      "category": "Extra HERO",
+      "card_types": "[怪兽|效果|连接] 战士/暗\n[LINK-3] 2500/- [↙][↓][↘]",
+      "ygopro_cid": 14052,
+      "has_in_game_text": false
+    },
+    {
+      "id": "xtra-hero-wonder-driver",
+      "name_en": "Xtra HERO Wonder Driver",
+      "name_cn_ref": "特异－英雄 神奇驱动者",
+      "category": "Extra HERO",
+      "card_types": "[怪兽|效果|连接] 战士/光\n[LINK-2] 1900/- [↑][↓]",
+      "ygopro_cid": 13543,
+      "has_in_game_text": false
+    },
+    {
+      "id": "xtra-hero-cross-crusader",
+      "name_en": "Xtra HERO Cross Crusader",
+      "name_cn_ref": "特异－英雄 十字魔侠",
+      "category": "Extra HERO",
+      "card_types": "[怪兽|效果|连接] 战士/暗\n[LINK-2] 1600/- [↙][↘]",
+      "ygopro_cid": 14295,
       "has_in_game_text": false
     },
     {
@@ -1184,48 +1220,12 @@
       "has_in_game_text": false
     },
     {
-      "id": "xtra-hero-cross-crusader",
-      "name_en": "Xtra HERO Cross Crusader",
-      "name_cn_ref": "特异－英雄 十字魔侠",
-      "category": "Extra HERO",
-      "card_types": "[怪兽|效果|连接] 战士/暗\n[LINK-2] 1600/- [↙][↘]",
-      "ygopro_cid": 14295,
-      "has_in_game_text": false
-    },
-    {
-      "id": "xtra-hero-dread-decimator",
-      "name_en": "Xtra HERO Dread Decimator",
-      "name_cn_ref": "特异－英雄 恐惧破坏者",
-      "category": "Extra HERO",
-      "card_types": "[怪兽|效果|连接] 战士/暗\n[LINK-3] 2500/- [↙][↓][↘]",
-      "ygopro_cid": 14052,
-      "has_in_game_text": false
-    },
-    {
-      "id": "xtra-hero-infernal-devicer",
-      "name_en": "Xtra HERO Infernal Devicer",
-      "name_cn_ref": "特异－英雄 地狱操控者",
-      "category": "Extra HERO",
-      "card_types": "[怪兽|效果|连接] 恶魔/暗\n[LINK-2] 1700/- [↙][↓]",
-      "ygopro_cid": 14936,
-      "has_in_game_text": false
-    },
-    {
-      "id": "xtra-hero-wonder-driver",
-      "name_en": "Xtra HERO Wonder Driver",
-      "name_cn_ref": "特异－英雄 神奇驱动者",
-      "category": "Extra HERO",
-      "card_types": "[怪兽|效果|连接] 战士/光\n[LINK-2] 1900/- [↑][↓]",
-      "ygopro_cid": 13543,
-      "has_in_game_text": false
-    },
-    {
-      "id": "masked-hero-acid",
-      "name_en": "Masked HERO Acid",
-      "name_cn_ref": "假面－英雄 酸水",
+      "id": "masked-hero-dark-law",
+      "name_en": "Masked HERO Dark Law",
+      "name_cn_ref": "假面－英雄 暗法",
       "category": "Masked HERO",
-      "card_types": "[怪兽|效果|融合] 战士/水\n[★8] 2600/2100",
-      "ygopro_cid": 9272,
+      "card_types": "[怪兽|效果|融合] 战士/暗\n[★6] 2400/1800",
+      "ygopro_cid": 11313,
       "has_in_game_text": false
     },
     {
@@ -1238,75 +1238,12 @@
       "has_in_game_text": false
     },
     {
-      "id": "masked-hero-atomic",
-      "name_en": "Masked HERO Atomic",
-      "name_cn_ref": "假面－英雄 原子",
-      "category": "Masked HERO",
-      "card_types": "[怪兽|效果|融合] 战士/炎\n[★8] 2600/2000",
-      "ygopro_cid": 21614,
-      "has_in_game_text": false
-    },
-    {
       "id": "masked-hero-blast",
       "name_en": "Masked HERO Blast",
       "name_cn_ref": "假面－英雄 暴风",
       "category": "Masked HERO",
       "card_types": "[怪兽|效果|融合] 战士/风\n[★6] 2200/1800",
       "ygopro_cid": 11930,
-      "has_in_game_text": false
-    },
-    {
-      "id": "masked-hero-dark-law",
-      "name_en": "Masked HERO Dark Law",
-      "name_cn_ref": "假面－英雄 暗法",
-      "category": "Masked HERO",
-      "card_types": "[怪兽|效果|融合] 战士/暗\n[★6] 2400/1800",
-      "ygopro_cid": 11313,
-      "has_in_game_text": false
-    },
-    {
-      "id": "masked-hero-dian",
-      "name_en": "Masked HERO Dian",
-      "name_cn_ref": "假面－英雄 晶钻",
-      "category": "Masked HERO",
-      "card_types": "[怪兽|效果|融合] 战士/地\n[★8] 2800/3000",
-      "ygopro_cid": 9559,
-      "has_in_game_text": false
-    },
-    {
-      "id": "masked-hero-divine-wind",
-      "name_en": "Masked HERO Divine Wind",
-      "name_cn_ref": "假面－英雄 神风",
-      "category": "Masked HERO",
-      "card_types": "[怪兽|效果|融合] 战士/风\n[★8] 2700/1900",
-      "ygopro_cid": 11312,
-      "has_in_game_text": false
-    },
-    {
-      "id": "masked-hero-dusk-crow",
-      "name_en": "Masked HERO Dusk Crow",
-      "name_cn_ref": "假面－英雄 暮鸦",
-      "category": "Masked HERO",
-      "card_types": "[怪兽|效果] 战士/暗\n[★4] 1200/1000",
-      "ygopro_cid": 9072,
-      "has_in_game_text": false
-    },
-    {
-      "id": "masked-hero-fountain",
-      "name_en": "Masked HERO Fountain",
-      "name_cn_ref": "假面－英雄 喷泉",
-      "category": "Masked HERO",
-      "card_types": "[怪兽|效果] 战士/水\n[★4] 1000/1400",
-      "ygopro_cid": 9270,
-      "has_in_game_text": false
-    },
-    {
-      "id": "masked-hero-furnace",
-      "name_en": "Masked HERO Furnace",
-      "name_cn_ref": "假面－英雄 焰炉",
-      "category": "Masked HERO",
-      "card_types": "[怪兽|效果] 战士/炎\n[★7] 2200/1000",
-      "ygopro_cid": 21613,
       "has_in_game_text": false
     },
     {
@@ -1328,6 +1265,69 @@
       "has_in_game_text": false
     },
     {
+      "id": "masked-hero-dian",
+      "name_en": "Masked HERO Dian",
+      "name_cn_ref": "假面－英雄 晶钻",
+      "category": "Masked HERO",
+      "card_types": "[怪兽|效果|融合] 战士/地\n[★8] 2800/3000",
+      "ygopro_cid": 9559,
+      "has_in_game_text": false
+    },
+    {
+      "id": "masked-hero-dusk-crow",
+      "name_en": "Masked HERO Dusk Crow",
+      "name_cn_ref": "假面－英雄 暮鸦",
+      "category": "Masked HERO",
+      "card_types": "[怪兽|效果] 战士/暗\n[★4] 1200/1000",
+      "ygopro_cid": 9072,
+      "has_in_game_text": false
+    },
+    {
+      "id": "masked-hero-fountain",
+      "name_en": "Masked HERO Fountain",
+      "name_cn_ref": "假面－英雄 喷泉",
+      "category": "Masked HERO",
+      "card_types": "[怪兽|效果] 战士/水\n[★4] 1000/1400",
+      "ygopro_cid": 9270,
+      "has_in_game_text": false
+    },
+    {
+      "id": "masked-hero-divine-wind",
+      "name_en": "Masked HERO Divine Wind",
+      "name_cn_ref": "假面－英雄 神风",
+      "category": "Masked HERO",
+      "card_types": "[怪兽|效果|融合] 战士/风\n[★8] 2700/1900",
+      "ygopro_cid": 11312,
+      "has_in_game_text": false
+    },
+    {
+      "id": "masked-hero-acid",
+      "name_en": "Masked HERO Acid",
+      "name_cn_ref": "假面－英雄 酸水",
+      "category": "Masked HERO",
+      "card_types": "[怪兽|效果|融合] 战士/水\n[★8] 2600/2100",
+      "ygopro_cid": 9272,
+      "has_in_game_text": false
+    },
+    {
+      "id": "masked-hero-furnace",
+      "name_en": "Masked HERO Furnace",
+      "name_cn_ref": "假面－英雄 焰炉",
+      "category": "Masked HERO",
+      "card_types": "[怪兽|效果] 战士/炎\n[★7] 2200/1000",
+      "ygopro_cid": 21613,
+      "has_in_game_text": false
+    },
+    {
+      "id": "masked-hero-atomic",
+      "name_en": "Masked HERO Atomic",
+      "name_cn_ref": "假面－英雄 原子",
+      "category": "Masked HERO",
+      "card_types": "[怪兽|效果|融合] 战士/炎\n[★8] 2600/2000",
+      "ygopro_cid": 21614,
+      "has_in_game_text": false
+    },
+    {
       "id": "masked-hero-vapor",
       "name_en": "Masked HERO Vapor",
       "name_cn_ref": "假面－英雄 蒸汽",
@@ -1337,40 +1337,13 @@
       "has_in_game_text": false
     },
     {
-      "id": "armed-neos",
-      "name_en": "Armed Neos",
-      "name_cn_ref": "武装新宇侠",
+      "id": "rainbow-neos",
+      "name_en": "Rainbow Neos",
+      "name_cn_ref": "彩虹新宇侠",
       "category": "Neos / Neo-Spacian",
-      "card_types": "[怪兽|效果|融合] 战士/风\n[★10] 3500/3000",
-      "ygopro_cid": 18426,
-      "has_in_game_text": false
-    },
-    {
-      "id": "en-engage-neo-space",
-      "name_en": "EN - Engage Neo Space",
-      "name_cn_ref": "EN－交战新宇空间",
-      "category": "Neos / Neo-Spacian",
-      "card_types": "[魔法]",
-      "ygopro_cid": 17453,
-      "has_in_game_text": false
-    },
-    {
-      "id": "en-shuffle",
-      "name_en": "EN Shuffle",
-      "name_cn_ref": "EN洗牌",
-      "category": "Neos / Neo-Spacian",
-      "card_types": "[魔法]",
-      "ygopro_cid": 17626,
-      "has_in_game_text": false
-    },
-    {
-      "id": "en-wave",
-      "name_en": "EN Wave",
-      "name_cn_ref": "EN波动",
-      "category": "Neos / Neo-Spacian",
-      "card_types": "[魔法|永续]",
-      "ygopro_cid": 17456,
-      "has_in_game_text": false
+      "card_types": "[怪兽|效果|融合] 战士/光\n[★10] 4500/3000",
+      "ygopro_cid": 7443,
+      "has_in_game_text": true
     },
     {
       "id": "instant-contact",
@@ -1391,6 +1364,15 @@
       "has_in_game_text": false
     },
     {
+      "id": "miracle-ejector",
+      "name_en": "Miracle Ejector",
+      "name_cn_ref": "奇迹除外士",
+      "category": "Neos / Neo-Spacian",
+      "card_types": "[怪兽|效果] 魔法师/地\n[★3] 400/400",
+      "ygopro_cid": 22593,
+      "has_in_game_text": false
+    },
+    {
       "id": "miracle-contact",
       "name_en": "Miracle Contact",
       "name_cn_ref": "奇迹接触",
@@ -1400,12 +1382,93 @@
       "has_in_game_text": false
     },
     {
-      "id": "miracle-ejector",
-      "name_en": "Miracle Ejector",
-      "name_cn_ref": "奇迹除外士",
+      "id": "armed-neos",
+      "name_en": "Armed Neos",
+      "name_cn_ref": "武装新宇侠",
       "category": "Neos / Neo-Spacian",
-      "card_types": "[怪兽|效果] 魔法师/地\n[★3] 400/400",
-      "ygopro_cid": 22593,
+      "card_types": "[怪兽|效果|融合] 战士/风\n[★10] 3500/3000",
+      "ygopro_cid": 18426,
+      "has_in_game_text": false
+    },
+    {
+      "id": "neo-spacian-grand-mole",
+      "name_en": "Neo-Spacian Grand Mole",
+      "name_cn_ref": "新空间人 大地鼹鼠",
+      "category": "Neos / Neo-Spacian",
+      "card_types": "[怪兽|效果] 岩石/地\n[★3] 900/300",
+      "ygopro_cid": 6770,
+      "has_in_game_text": false
+    },
+    {
+      "id": "neo-spacian-dark-panther",
+      "name_en": "Neo-Spacian Dark Panther",
+      "name_cn_ref": "新空间人 漆黑猎豹",
+      "category": "Neos / Neo-Spacian",
+      "card_types": "[怪兽|效果] 兽/暗\n[★3] 1000/500",
+      "ygopro_cid": 6772,
+      "has_in_game_text": false
+    },
+    {
+      "id": "neo-spacian-aqua-dolphin",
+      "name_en": "Neo-Spacian Aqua Dolphin",
+      "name_cn_ref": "新空间人 水波海豚",
+      "category": "Neos / Neo-Spacian",
+      "card_types": "[怪兽|效果] 战士/水\n[★3] 600/800",
+      "ygopro_cid": 6768,
+      "has_in_game_text": false
+    },
+    {
+      "id": "neo-spacian-glow-moss",
+      "name_en": "Neo-Spacian Glow Moss",
+      "name_cn_ref": "新空间侠·光辉青苔",
+      "category": "Neos / Neo-Spacian",
+      "card_types": "[怪兽|效果] 植物/光\n[★3] 300/900",
+      "ygopro_cid": 6771,
+      "has_in_game_text": false
+    },
+    {
+      "id": "neo-spacian-marine-dolphin",
+      "name_en": "Neo-Spacian Marine Dolphin",
+      "name_cn_ref": "新空间侠·海洋海豚",
+      "category": "Neos / Neo-Spacian",
+      "card_types": "[怪兽|效果|融合] 战士/水\n[★4] 900/1100",
+      "ygopro_cid": 7174,
+      "has_in_game_text": false
+    },
+    {
+      "id": "neo-spacian-flare-scarab",
+      "name_en": "Neo-Spacian Flare Scarab",
+      "name_cn_ref": "新空间侠·火焰甲虫",
+      "category": "Neos / Neo-Spacian",
+      "card_types": "[怪兽|效果] 昆虫/炎\n[★3] 500/500",
+      "ygopro_cid": 6773,
+      "has_in_game_text": false
+    },
+    {
+      "id": "neo-spacian-twinkle-moss",
+      "name_en": "Neo-Spacian Twinkle Moss",
+      "name_cn_ref": "新空间侠·闪烁青苔",
+      "category": "Neos / Neo-Spacian",
+      "card_types": "[怪兽|效果|融合] 植物/光\n[★4] 500/1100",
+      "ygopro_cid": 7441,
+      "has_in_game_text": false
+    },
+    {
+      "id": "neo-spacian-air-hummingbird",
+      "name_en": "Neo-Spacian Air Hummingbird",
+      "name_cn_ref": "新空间侠·天空蜂鸟",
+      "category": "Neos / Neo-Spacian",
+      "card_types": "[怪兽|效果] 鸟兽/风\n[★3] 800/600",
+      "ygopro_cid": 6769,
+      "has_in_game_text": false
+    },
+    {
+      "id": "neos-fusion",
+      "name_en": "Neos Fusion",
+      "name_cn_ref": "新宇结合",
+      "category": "Neos / Neo-Spacian",
+      "card_types": "[魔法]",
+      "ygopro_cid": 14137,
       "has_in_game_text": false
     },
     {
@@ -1436,114 +1499,6 @@
       "has_in_game_text": false
     },
     {
-      "id": "neo-spacian-air-hummingbird",
-      "name_en": "Neo-Spacian Air Hummingbird",
-      "name_cn_ref": "新空间侠·天空蜂鸟",
-      "category": "Neos / Neo-Spacian",
-      "card_types": "[怪兽|效果] 鸟兽/风\n[★3] 800/600",
-      "ygopro_cid": 6769,
-      "has_in_game_text": false
-    },
-    {
-      "id": "neo-spacian-aqua-dolphin",
-      "name_en": "Neo-Spacian Aqua Dolphin",
-      "name_cn_ref": "新空间人 水波海豚",
-      "category": "Neos / Neo-Spacian",
-      "card_types": "[怪兽|效果] 战士/水\n[★3] 600/800",
-      "ygopro_cid": 6768,
-      "has_in_game_text": false
-    },
-    {
-      "id": "neo-spacian-dark-panther",
-      "name_en": "Neo-Spacian Dark Panther",
-      "name_cn_ref": "新空间人 漆黑猎豹",
-      "category": "Neos / Neo-Spacian",
-      "card_types": "[怪兽|效果] 兽/暗\n[★3] 1000/500",
-      "ygopro_cid": 6772,
-      "has_in_game_text": false
-    },
-    {
-      "id": "neo-spacian-flare-scarab",
-      "name_en": "Neo-Spacian Flare Scarab",
-      "name_cn_ref": "新空间侠·火焰甲虫",
-      "category": "Neos / Neo-Spacian",
-      "card_types": "[怪兽|效果] 昆虫/炎\n[★3] 500/500",
-      "ygopro_cid": 6773,
-      "has_in_game_text": false
-    },
-    {
-      "id": "neo-spacian-glow-moss",
-      "name_en": "Neo-Spacian Glow Moss",
-      "name_cn_ref": "新空间侠·光辉青苔",
-      "category": "Neos / Neo-Spacian",
-      "card_types": "[怪兽|效果] 植物/光\n[★3] 300/900",
-      "ygopro_cid": 6771,
-      "has_in_game_text": false
-    },
-    {
-      "id": "neo-spacian-grand-mole",
-      "name_en": "Neo-Spacian Grand Mole",
-      "name_cn_ref": "新空间人 大地鼹鼠",
-      "category": "Neos / Neo-Spacian",
-      "card_types": "[怪兽|效果] 岩石/地\n[★3] 900/300",
-      "ygopro_cid": 6770,
-      "has_in_game_text": false
-    },
-    {
-      "id": "neo-spacian-marine-dolphin",
-      "name_en": "Neo-Spacian Marine Dolphin",
-      "name_cn_ref": "新空间侠·海洋海豚",
-      "category": "Neos / Neo-Spacian",
-      "card_types": "[怪兽|效果|融合] 战士/水\n[★4] 900/1100",
-      "ygopro_cid": 7174,
-      "has_in_game_text": false
-    },
-    {
-      "id": "neo-spacian-twinkle-moss",
-      "name_en": "Neo-Spacian Twinkle Moss",
-      "name_cn_ref": "新空间侠·闪烁青苔",
-      "category": "Neos / Neo-Spacian",
-      "card_types": "[怪兽|效果|融合] 植物/光\n[★4] 500/1100",
-      "ygopro_cid": 7441,
-      "has_in_game_text": false
-    },
-    {
-      "id": "neos-force",
-      "name_en": "Neos Force",
-      "name_cn_ref": "新宇之力",
-      "category": "Neos / Neo-Spacian",
-      "card_types": "[魔法|装备]",
-      "ygopro_cid": 6993,
-      "has_in_game_text": false
-    },
-    {
-      "id": "neos-fusion",
-      "name_en": "Neos Fusion",
-      "name_cn_ref": "新宇结合",
-      "category": "Neos / Neo-Spacian",
-      "card_types": "[魔法]",
-      "ygopro_cid": 14137,
-      "has_in_game_text": false
-    },
-    {
-      "id": "neos-wiseman",
-      "name_en": "Neos Wiseman",
-      "name_cn_ref": "新宇贤人",
-      "category": "Neos / Neo-Spacian",
-      "card_types": "[怪兽|效果|特殊召唤] 魔法师/光\n[★10] 3000/3000",
-      "ygopro_cid": 7805,
-      "has_in_game_text": false
-    },
-    {
-      "id": "rainbow-neos",
-      "name_en": "Rainbow Neos",
-      "name_cn_ref": "彩虹新宇侠",
-      "category": "Neos / Neo-Spacian",
-      "card_types": "[怪兽|效果|融合] 战士/光\n[★10] 4500/3000",
-      "ygopro_cid": 7443,
-      "has_in_game_text": true
-    },
-    {
       "id": "reverse-of-neos",
       "name_en": "Reverse of Neos",
       "name_cn_ref": "新宇侠的逆转",
@@ -1562,174 +1517,48 @@
       "has_in_game_text": false
     },
     {
-      "id": "a-hero-lives",
-      "name_en": "A Hero Lives",
-      "name_cn_ref": "英雄到来",
-      "category": "Support",
-      "card_types": "[魔法]",
-      "ygopro_cid": 7187,
+      "id": "neos-wiseman",
+      "name_en": "Neos Wiseman",
+      "name_cn_ref": "新宇贤人",
+      "category": "Neos / Neo-Spacian",
+      "card_types": "[怪兽|效果|特殊召唤] 魔法师/光\n[★10] 3000/3000",
+      "ygopro_cid": 7805,
       "has_in_game_text": false
     },
     {
-      "id": "change-of-hero-reflector-ray",
-      "name_en": "Change of Hero - Reflector Ray",
-      "name_cn_ref": "英雄变化-反光体",
-      "category": "Support",
-      "card_types": "[陷阱]",
-      "ygopro_cid": 7005,
-      "has_in_game_text": false
-    },
-    {
-      "id": "cross-keeper",
-      "name_en": "Cross Keeper",
-      "name_cn_ref": "交叉看守员",
-      "category": "Support",
-      "card_types": "[怪兽|效果] 战士/暗\n[★2] 400/400",
-      "ygopro_cid": 17404,
-      "has_in_game_text": false
-    },
-    {
-      "id": "double-hero-attack",
-      "name_en": "Double Hero Attack",
-      "name_cn_ref": "二重英雄攻击",
-      "category": "Support",
-      "card_types": "[魔法|速攻]",
-      "ygopro_cid": 14217,
-      "has_in_game_text": false
-    },
-    {
-      "id": "e-emergency-call",
-      "name_en": "E - Emergency Call",
-      "name_cn_ref": "E－紧急呼救",
-      "category": "Support",
-      "card_types": "[魔法]",
-      "ygopro_cid": 6672,
-      "has_in_game_text": false
-    },
-    {
-      "id": "fake-hero",
-      "name_en": "Fake Hero",
-      "name_cn_ref": "冒牌英雄",
-      "category": "Support",
-      "card_types": "[魔法]",
-      "ygopro_cid": 6779,
-      "has_in_game_text": false
-    },
-    {
-      "id": "favorite-contact",
-      "name_en": "Favorite Contact",
-      "name_cn_ref": "至爱接触",
-      "category": "Support",
-      "card_types": "[陷阱]",
-      "ygopro_cid": 17471,
-      "has_in_game_text": false
-    },
-    {
-      "id": "favorite-hero",
-      "name_en": "Favorite Hero",
-      "name_cn_ref": "至爱英雄",
-      "category": "Support",
+      "id": "neos-force",
+      "name_en": "Neos Force",
+      "name_cn_ref": "新宇之力",
+      "category": "Neos / Neo-Spacian",
       "card_types": "[魔法|装备]",
-      "ygopro_cid": 14913,
+      "ygopro_cid": 6993,
       "has_in_game_text": false
     },
     {
-      "id": "fusion-destiny",
-      "name_en": "Fusion Destiny",
-      "name_cn_ref": "结合命运",
-      "category": "Support",
+      "id": "en-engage-neo-space",
+      "name_en": "EN - Engage Neo Space",
+      "name_cn_ref": "EN－交战新宇空间",
+      "category": "Neos / Neo-Spacian",
       "card_types": "[魔法]",
-      "ygopro_cid": 14304,
+      "ygopro_cid": 17453,
       "has_in_game_text": false
     },
     {
-      "id": "hero-barrier",
-      "name_en": "Hero Barrier",
-      "name_cn_ref": "英雄障壁",
-      "category": "Support",
-      "card_types": "[陷阱]",
-      "ygopro_cid": 6495,
+      "id": "en-wave",
+      "name_en": "EN Wave",
+      "name_cn_ref": "EN波动",
+      "category": "Neos / Neo-Spacian",
+      "card_types": "[魔法|永续]",
+      "ygopro_cid": 17456,
       "has_in_game_text": false
     },
     {
-      "id": "hero-blast",
-      "name_en": "Hero Blast",
-      "name_cn_ref": "英雄炸裂",
-      "category": "Support",
-      "card_types": "[陷阱]",
-      "ygopro_cid": 7637,
-      "has_in_game_text": false
-    },
-    {
-      "id": "hero-counterattack",
-      "name_en": "Hero Counterattack",
-      "name_cn_ref": "英雄逆袭",
-      "category": "Support",
-      "card_types": "[陷阱]",
-      "ygopro_cid": 7160,
-      "has_in_game_text": false
-    },
-    {
-      "id": "hero-flash",
-      "name_en": "Hero Flash!!",
-      "name_cn_ref": "英雄一闪！！",
-      "category": "Support",
+      "id": "en-shuffle",
+      "name_en": "EN Shuffle",
+      "name_cn_ref": "EN洗牌",
+      "category": "Neos / Neo-Spacian",
       "card_types": "[魔法]",
-      "ygopro_cid": 6675,
-      "has_in_game_text": false
-    },
-    {
-      "id": "hero-heart",
-      "name_en": "Hero Heart",
-      "name_cn_ref": "英雄之心",
-      "category": "Support",
-      "card_types": "[魔法]",
-      "ygopro_cid": 6571,
-      "has_in_game_text": false
-    },
-    {
-      "id": "hero-mask",
-      "name_en": "Hero Mask",
-      "name_cn_ref": "英雄假面",
-      "category": "Support",
-      "card_types": "[魔法]",
-      "ygopro_cid": 7618,
-      "has_in_game_text": false
-    },
-    {
-      "id": "hero-medal",
-      "name_en": "Hero Medal",
-      "name_cn_ref": "英雄奖章",
-      "category": "Support",
-      "card_types": "[陷阱]",
-      "ygopro_cid": 7006,
-      "has_in_game_text": false
-    },
-    {
-      "id": "hero-ring",
-      "name_en": "Hero Ring",
-      "name_cn_ref": "英雄光环",
-      "category": "Support",
-      "card_types": "[陷阱]",
-      "ygopro_cid": 6528,
-      "has_in_game_text": false
-    },
-    {
-      "id": "hero-signal",
-      "name_en": "Hero Signal",
-      "name_cn_ref": "英雄信号",
-      "category": "Support",
-      "card_types": "[陷阱]",
-      "ygopro_cid": 6356,
-      "has_in_game_text": false
-    },
-    {
-      "id": "hero-spirit",
-      "name_en": "Hero Spirit",
-      "name_cn_ref": "英雄精神",
-      "category": "Support",
-      "card_types": "[陷阱]",
-      "ygopro_cid": 6584,
+      "ygopro_cid": 17626,
       "has_in_game_text": false
     },
     {
@@ -1742,21 +1571,30 @@
       "has_in_game_text": false
     },
     {
-      "id": "hero-s-rule-1-five-freedoms",
-      "name_en": "Hero's Rule 1: Five Freedoms",
-      "name_cn_ref": "英雄法则1 五大自由",
-      "category": "Support",
-      "card_types": "[陷阱]",
-      "ygopro_cid": 21757,
-      "has_in_game_text": false
-    },
-    {
       "id": "legacy-of-a-hero",
       "name_en": "Legacy of a HERO",
       "name_cn_ref": "－英雄－之遗产",
       "category": "Support",
       "card_types": "[魔法]",
       "ygopro_cid": 8150,
+      "has_in_game_text": false
+    },
+    {
+      "id": "super-polymerization",
+      "name_en": "Super Polymerization",
+      "name_cn_ref": "超融合",
+      "category": "Support",
+      "card_types": "[魔法|速攻]",
+      "ygopro_cid": 7445,
+      "has_in_game_text": false
+    },
+    {
+      "id": "double-hero-attack",
+      "name_en": "Double Hero Attack",
+      "name_cn_ref": "二重英雄攻击",
+      "category": "Support",
+      "card_types": "[魔法|速攻]",
+      "ygopro_cid": 14217,
       "has_in_game_text": false
     },
     {
@@ -1787,21 +1625,30 @@
       "has_in_game_text": false
     },
     {
-      "id": "miracle-fusion",
-      "name_en": "Miracle Fusion",
-      "name_cn_ref": "奇迹结合",
+      "id": "cross-keeper",
+      "name_en": "Cross Keeper",
+      "name_cn_ref": "交叉看守员",
       "category": "Support",
-      "card_types": "[魔法]",
-      "ygopro_cid": 6432,
+      "card_types": "[怪兽|效果] 战士/暗\n[★2] 400/400",
+      "ygopro_cid": 17404,
       "has_in_game_text": false
     },
     {
-      "id": "polymerization",
-      "name_en": "Polymerization",
-      "name_cn_ref": "融合",
+      "id": "fusion-destiny",
+      "name_en": "Fusion Destiny",
+      "name_cn_ref": "结合命运",
       "category": "Support",
       "card_types": "[魔法]",
-      "ygopro_cid": 4837,
+      "ygopro_cid": 14304,
+      "has_in_game_text": false
+    },
+    {
+      "id": "fake-hero",
+      "name_en": "Fake Hero",
+      "name_cn_ref": "冒牌英雄",
+      "category": "Support",
+      "card_types": "[魔法]",
+      "ygopro_cid": 6779,
       "has_in_game_text": false
     },
     {
@@ -1823,12 +1670,183 @@
       "has_in_game_text": false
     },
     {
-      "id": "super-polymerization",
-      "name_en": "Super Polymerization",
-      "name_cn_ref": "超融合",
+      "id": "miracle-fusion",
+      "name_en": "Miracle Fusion",
+      "name_cn_ref": "奇迹结合",
       "category": "Support",
-      "card_types": "[魔法|速攻]",
-      "ygopro_cid": 7445,
+      "card_types": "[魔法]",
+      "ygopro_cid": 6432,
+      "has_in_game_text": false
+    },
+    {
+      "id": "polymerization",
+      "name_en": "Polymerization",
+      "name_cn_ref": "融合",
+      "category": "Support",
+      "card_types": "[魔法]",
+      "ygopro_cid": 4837,
+      "has_in_game_text": false
+    },
+    {
+      "id": "change-of-hero-reflector-ray",
+      "name_en": "Change of Hero - Reflector Ray",
+      "name_cn_ref": "英雄变化-反光体",
+      "category": "Support",
+      "card_types": "[陷阱]",
+      "ygopro_cid": 7005,
+      "has_in_game_text": false
+    },
+    {
+      "id": "a-hero-lives",
+      "name_en": "A Hero Lives",
+      "name_cn_ref": "英雄到来",
+      "category": "Support",
+      "card_types": "[魔法]",
+      "ygopro_cid": 7187,
+      "has_in_game_text": false
+    },
+    {
+      "id": "hero-s-rule-1-five-freedoms",
+      "name_en": "Hero's Rule 1: Five Freedoms",
+      "name_cn_ref": "英雄法则1 五大自由",
+      "category": "Support",
+      "card_types": "[陷阱]",
+      "ygopro_cid": 21757,
+      "has_in_game_text": false
+    },
+    {
+      "id": "hero-ring",
+      "name_en": "Hero Ring",
+      "name_cn_ref": "英雄光环",
+      "category": "Support",
+      "card_types": "[陷阱]",
+      "ygopro_cid": 6528,
+      "has_in_game_text": false
+    },
+    {
+      "id": "hero-mask",
+      "name_en": "Hero Mask",
+      "name_cn_ref": "英雄假面",
+      "category": "Support",
+      "card_types": "[魔法]",
+      "ygopro_cid": 7618,
+      "has_in_game_text": false
+    },
+    {
+      "id": "hero-medal",
+      "name_en": "Hero Medal",
+      "name_cn_ref": "英雄奖章",
+      "category": "Support",
+      "card_types": "[陷阱]",
+      "ygopro_cid": 7006,
+      "has_in_game_text": false
+    },
+    {
+      "id": "hero-spirit",
+      "name_en": "Hero Spirit",
+      "name_cn_ref": "英雄精神",
+      "category": "Support",
+      "card_types": "[陷阱]",
+      "ygopro_cid": 6584,
+      "has_in_game_text": false
+    },
+    {
+      "id": "hero-counterattack",
+      "name_en": "Hero Counterattack",
+      "name_cn_ref": "英雄逆袭",
+      "category": "Support",
+      "card_types": "[陷阱]",
+      "ygopro_cid": 7160,
+      "has_in_game_text": false
+    },
+    {
+      "id": "hero-signal",
+      "name_en": "Hero Signal",
+      "name_cn_ref": "英雄信号",
+      "category": "Support",
+      "card_types": "[陷阱]",
+      "ygopro_cid": 6356,
+      "has_in_game_text": false
+    },
+    {
+      "id": "hero-flash",
+      "name_en": "Hero Flash!!",
+      "name_cn_ref": "英雄一闪！！",
+      "category": "Support",
+      "card_types": "[魔法]",
+      "ygopro_cid": 6675,
+      "has_in_game_text": false
+    },
+    {
+      "id": "hero-blast",
+      "name_en": "Hero Blast",
+      "name_cn_ref": "英雄炸裂",
+      "category": "Support",
+      "card_types": "[陷阱]",
+      "ygopro_cid": 7637,
+      "has_in_game_text": false
+    },
+    {
+      "id": "hero-barrier",
+      "name_en": "Hero Barrier",
+      "name_cn_ref": "英雄障壁",
+      "category": "Support",
+      "card_types": "[陷阱]",
+      "ygopro_cid": 6495,
+      "has_in_game_text": false
+    },
+    {
+      "id": "hero-heart",
+      "name_en": "Hero Heart",
+      "name_cn_ref": "英雄之心",
+      "category": "Support",
+      "card_types": "[魔法]",
+      "ygopro_cid": 6571,
+      "has_in_game_text": false
+    },
+    {
+      "id": "favorite-contact",
+      "name_en": "Favorite Contact",
+      "name_cn_ref": "至爱接触",
+      "category": "Support",
+      "card_types": "[陷阱]",
+      "ygopro_cid": 17471,
+      "has_in_game_text": false
+    },
+    {
+      "id": "favorite-hero",
+      "name_en": "Favorite Hero",
+      "name_cn_ref": "至爱英雄",
+      "category": "Support",
+      "card_types": "[魔法|装备]",
+      "ygopro_cid": 14913,
+      "has_in_game_text": false
+    },
+    {
+      "id": "e-emergency-call",
+      "name_en": "E - Emergency Call",
+      "name_cn_ref": "E－紧急呼救",
+      "category": "Support",
+      "card_types": "[魔法]",
+      "ygopro_cid": 6672,
+      "has_in_game_text": false
+    },
+    {
+      "id": "vision-hero-vyon",
+      "name_en": "Vision HERO Vyon",
+      "name_cn_ref": "幻影－英雄 拜昂",
+      "category": "Vision HERO",
+      "card_types": "[怪兽|效果] 战士/暗\n[★4] 1000/1200",
+      "ygopro_cid": 9229,
+      "has_in_game_text": false
+    },
+    {
+      "id": "vision-hero-multiply-guy",
+      "name_en": "Vision HERO Multiply Guy",
+      "name_cn_ref": "幻影－英雄 倍增魔侠",
+      "category": "Vision HERO",
+      "card_types": "[怪兽|效果] 战士/暗\n[★3] 800/700",
+      "ygopro_cid": 9059,
       "has_in_game_text": false
     },
     {
@@ -1850,6 +1868,42 @@
       "has_in_game_text": false
     },
     {
+      "id": "vision-hero-trinity",
+      "name_en": "Vision HERO Trinity",
+      "name_cn_ref": "幻影－英雄 三位一体",
+      "category": "Vision HERO",
+      "card_types": "[怪兽|效果|融合] 战士/暗\n[★8] 2500/2000",
+      "ygopro_cid": 9196,
+      "has_in_game_text": false
+    },
+    {
+      "id": "vision-hero-poisoner",
+      "name_en": "Vision HERO Poisoner",
+      "name_cn_ref": "幻影－英雄 投毒者",
+      "category": "Vision HERO",
+      "card_types": "[怪兽|效果] 战士/暗\n[★3] 900/700",
+      "ygopro_cid": 9071,
+      "has_in_game_text": false
+    },
+    {
+      "id": "vision-hero-witch-raider",
+      "name_en": "Vision HERO Witch Raider",
+      "name_cn_ref": "幻影－英雄 突袭魔女",
+      "category": "Vision HERO",
+      "card_types": "[怪兽|效果] 战士/暗\n[★8] 2700/1900",
+      "ygopro_cid": 9074,
+      "has_in_game_text": false
+    },
+    {
+      "id": "vision-hero-minimum-ray",
+      "name_en": "Vision HERO Minimum Ray",
+      "name_cn_ref": "幻影－英雄 微射线",
+      "category": "Vision HERO",
+      "card_types": "[怪兽|效果] 战士/暗\n[★3] 1200/700",
+      "ygopro_cid": 9055,
+      "has_in_game_text": false
+    },
+    {
       "id": "vision-hero-gravito",
       "name_en": "Vision HERO Gravito",
       "name_cn_ref": "幻影－英雄 引力",
@@ -1866,60 +1920,8 @@
       "card_types": "[怪兽|效果] 战士/暗\n[★3] 900/1100",
       "ygopro_cid": 9063,
       "has_in_game_text": false
-    },
-    {
-      "id": "vision-hero-minimum-ray",
-      "name_en": "Vision HERO Minimum Ray",
-      "name_cn_ref": "幻影－英雄 微射线",
-      "category": "Vision HERO",
-      "card_types": "[怪兽|效果] 战士/暗\n[★3] 1200/700",
-      "ygopro_cid": 9055,
-      "has_in_game_text": false
-    },
-    {
-      "id": "vision-hero-multiply-guy",
-      "name_en": "Vision HERO Multiply Guy",
-      "name_cn_ref": "幻影－英雄 倍增魔侠",
-      "category": "Vision HERO",
-      "card_types": "[怪兽|效果] 战士/暗\n[★3] 800/700",
-      "ygopro_cid": 9059,
-      "has_in_game_text": false
-    },
-    {
-      "id": "vision-hero-poisoner",
-      "name_en": "Vision HERO Poisoner",
-      "name_cn_ref": "幻影－英雄 投毒者",
-      "category": "Vision HERO",
-      "card_types": "[怪兽|效果] 战士/暗\n[★3] 900/700",
-      "ygopro_cid": 9071,
-      "has_in_game_text": false
-    },
-    {
-      "id": "vision-hero-trinity",
-      "name_en": "Vision HERO Trinity",
-      "name_cn_ref": "幻影－英雄 三位一体",
-      "category": "Vision HERO",
-      "card_types": "[怪兽|效果|融合] 战士/暗\n[★8] 2500/2000",
-      "ygopro_cid": 9196,
-      "has_in_game_text": false
-    },
-    {
-      "id": "vision-hero-vyon",
-      "name_en": "Vision HERO Vyon",
-      "name_cn_ref": "幻影－英雄 拜昂",
-      "category": "Vision HERO",
-      "card_types": "[怪兽|效果] 战士/暗\n[★4] 1000/1200",
-      "ygopro_cid": 9229,
-      "has_in_game_text": false
-    },
-    {
-      "id": "vision-hero-witch-raider",
-      "name_en": "Vision HERO Witch Raider",
-      "name_cn_ref": "幻影－英雄 突袭魔女",
-      "category": "Vision HERO",
-      "card_types": "[怪兽|效果] 战士/暗\n[★8] 2700/1900",
-      "ygopro_cid": 9074,
-      "has_in_game_text": false
     }
-  ]
+  ],
+  "name_cn_status": "pending_international_server",
+  "name_cn_note": "当前 name_cn_ref 来自 ygocdb 简中官方库（偏国服译名），不是国际服简体中文译名；待从国际服客户端文本重建。"
 }
