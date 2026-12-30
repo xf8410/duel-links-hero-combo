@@ -25,6 +25,12 @@
       "name_cn": "元素－英雄 雷霆巨人",
       "name_en": "Elemental HERO Thunder Giant",
       "file": "elemental-hero-thunder-giant.json"
+    },
+    {
+      "id": "rainbow-neos",
+      "name_cn": "彩虹新宇侠",
+      "name_en": "Rainbow Neos",
+      "file": "rainbow-neos.json"
     }
   ]
 }
