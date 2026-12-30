@@ -4,7 +4,7 @@
 
 - `duel_links_hero_cards.json`：机器可读清单。
 - `duel_links_hero_cards.md`：按字段分组的勾选清单，方便逐项标出“没有的卡”。
-- `user_collection_status.json`：用户明确表示没有的卡；后续牌池收窄与规则模拟默认这些卡不可用。
+- `user_collection_status.json`：用户明确表示没有或已持有的卡（含收藏数量）；后续牌池收窄与规则模拟默认 `missing` 中的卡不可用。
 
 ## 范围
 

@@ -2,7 +2,7 @@
 
 > 来源：Duel Links Meta 卡牌 sitemap 的 Speed Duel 卡；已排除 Rush Duel 卡。中文名先取简中卡库参考译名，游戏内卡面文本为准。
 
-共 212 张。
+共 213 张。
 
 ## Destiny HERO（33）
 
@@ -195,37 +195,38 @@
 24. [ ] 新宇侠的逆转 / Reverse of Neos — [魔法|速攻]
 25. [ ] 新宇侠之怒 / Wrath of Neos — [魔法]
 
-## Support（29）
+## Support（30）
 
 1. [ ] 英雄到来 / A Hero Lives — [魔法]
 2. [ ] 英雄变化-反光体 / Change of Hero - Reflector Ray — [陷阱]
-3. [ ] 二重英雄攻击 / Double Hero Attack — [魔法|速攻]
-4. [ ] E－紧急呼救 / E - Emergency Call — [魔法]
-5. [ ] 冒牌英雄 / Fake Hero — [魔法]
-6. [ ] 至爱接触 / Favorite Contact — [陷阱]
-7. [ ] 至爱英雄 / Favorite Hero — [魔法|装备]
-8. [ ] 结合命运 / Fusion Destiny — [魔法]
-9. [ ] 英雄障壁 / Hero Barrier — [陷阱]
-10. [ ] 英雄炸裂 / Hero Blast — [陷阱]
-11. [ ] 英雄逆袭 / Hero Counterattack — [陷阱]
-12. [ ] 英雄一闪！！ / Hero Flash!! — [魔法]
-13. [ ] 英雄之心 / Hero Heart — [魔法]
-14. [ ] 英雄假面 / Hero Mask — [魔法]
-15. [ ] 英雄奖章 / Hero Medal — [陷阱]
-16. [ ] 英雄光环 / Hero Ring — [陷阱]
-17. [ ] 英雄信号 / Hero Signal — [陷阱]
-18. [ ] 英雄精神 / Hero Spirit — [陷阱]
-19. [ ] －英雄－之绊 / HERO's Bond — [魔法]
-20. [ ] 英雄法则1 五大自由 / Hero's Rule 1: Five Freedoms — [陷阱]
-21. [ ] －英雄－之遗产 / Legacy of a HERO — [魔法]
-22. [ ] 假面变换 / Mask Change — [魔法|速攻]
-23. [ ] 假面变换二型 / Mask Change II — [魔法|速攻]
-24. [ ] 假面补给 / Mask Charge — [魔法]
-25. [ ] 奇迹结合 / Miracle Fusion — [魔法]
-26. [ ] 融合 / Polymerization — [魔法]
-27. [ ] 摩天楼 / Skyscraper — [魔法|场地]
-28. [ ] 摩天楼2-英雄都市 / Skyscraper 2 - Hero City — [魔法|场地]
-29. [ ] 超融合 / Super Polymerization — [魔法|速攻]
+3. [ ] 交叉看守员 / Cross Keeper — [怪兽|效果] 战士/暗 [★2] 400/400
+4. [ ] 二重英雄攻击 / Double Hero Attack — [魔法|速攻]
+5. [ ] E－紧急呼救 / E - Emergency Call — [魔法]
+6. [ ] 冒牌英雄 / Fake Hero — [魔法]
+7. [ ] 至爱接触 / Favorite Contact — [陷阱]
+8. [ ] 至爱英雄 / Favorite Hero — [魔法|装备]
+9. [ ] 结合命运 / Fusion Destiny — [魔法]
+10. [ ] 英雄障壁 / Hero Barrier — [陷阱]
+11. [ ] 英雄炸裂 / Hero Blast — [陷阱]
+12. [ ] 英雄逆袭 / Hero Counterattack — [陷阱]
+13. [ ] 英雄一闪！！ / Hero Flash!! — [魔法]
+14. [ ] 英雄之心 / Hero Heart — [魔法]
+15. [ ] 英雄假面 / Hero Mask — [魔法]
+16. [ ] 英雄奖章 / Hero Medal — [陷阱]
+17. [ ] 英雄光环 / Hero Ring — [陷阱]
+18. [ ] 英雄信号 / Hero Signal — [陷阱]
+19. [ ] 英雄精神 / Hero Spirit — [陷阱]
+20. [ ] －英雄－之绊 / HERO's Bond — [魔法]
+21. [ ] 英雄法则1 五大自由 / Hero's Rule 1: Five Freedoms — [陷阱]
+22. [ ] －英雄－之遗产 / Legacy of a HERO — [魔法]
+23. [ ] 假面变换 / Mask Change — [魔法|速攻]
+24. [ ] 假面变换二型 / Mask Change II — [魔法|速攻]
+25. [ ] 假面补给 / Mask Charge — [魔法]
+26. [ ] 奇迹结合 / Miracle Fusion — [魔法]
+27. [ ] 融合 / Polymerization — [魔法]
+28. [ ] 摩天楼 / Skyscraper — [魔法|场地]
+29. [ ] 摩天楼2-英雄都市 / Skyscraper 2 - Hero City — [魔法|场地]
+30. [ ] 超融合 / Super Polymerization — [魔法|速攻]
 
 ## Vision HERO（10）
 

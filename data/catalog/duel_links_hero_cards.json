@@ -2,7 +2,7 @@
   "schema_version": 1,
   "description": "Duel Links HERO-related card checklist curated from Duel Links Meta card sitemap (Speed Duel only; Rush cards excluded by requiring OCG/TCG database match). Chinese names are reference names; in-game Duel Links text is authoritative.",
   "source": "https://www.duellinksmeta.com/sitemap-cards.xml + https://ygocdb.com/api/v0/cards.zip",
-  "total": 212,
+  "total": 213,
   "cards": [
     {
       "id": "destiny-hero-blade-master",
@@ -1577,6 +1577,15 @@
       "category": "Support",
       "card_types": "[陷阱]",
       "ygopro_cid": 7005,
+      "has_in_game_text": false
+    },
+    {
+      "id": "cross-keeper",
+      "name_en": "Cross Keeper",
+      "name_cn_ref": "交叉看守员",
+      "category": "Support",
+      "card_types": "[怪兽|效果] 战士/暗\n[★2] 400/400",
+      "ygopro_cid": 17404,
       "has_in_game_text": false
     },
     {

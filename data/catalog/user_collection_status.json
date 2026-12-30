@@ -1,7 +1,7 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "updated_at": "2026-12-30",
-  "description": "用户明确表示自己没有的 Duel Links HERO 相关卡。后续牌池收窄与规则模拟默认这些卡不可用。",
+  "description": "用户明确表示没有或已持有的 Duel Links 相关卡。后续牌池收窄与规则模拟默认 missing 中的卡不可用，owned 中的卡按其收藏数量记录；卡组投入仍受同名 3 张与禁限表约束。",
   "missing": [
     {
       "id": "elemental-hero-spirit-of-neos",
@@ -17,6 +17,113 @@
       "id": "neo-space-connector",
       "name_en": "Neo Space Connector",
       "name_cn_ref": "新宇空间连结者"
+    }
+  ],
+  "owned": [
+    {
+      "id": "elemental-hero-stratos",
+      "name_en": "Elemental HERO Stratos",
+      "name_cn_ref": "元素－英雄 大气人",
+      "name_cn_user": "元素－英雄 天空侠",
+      "quantity": 1,
+      "in_hero_catalog": true
+    },
+    {
+      "id": "miracle-ejector",
+      "name_en": "Miracle Ejector",
+      "name_cn_ref": "奇迹除外士",
+      "name_cn_user": "奇迹除外士",
+      "quantity": 2,
+      "in_hero_catalog": true
+    },
+    {
+      "id": "cross-keeper",
+      "name_en": "Cross Keeper",
+      "name_cn_ref": "交叉看守员",
+      "name_cn_user": "交叉看守员",
+      "quantity": 1,
+      "in_hero_catalog": true
+    },
+    {
+      "id": "vision-hero-witch-raider",
+      "name_en": "Vision HERO Witch Raider",
+      "name_cn_ref": "幻影－英雄 突袭魔女",
+      "name_cn_user": "幻影－英雄 突袭魔女",
+      "quantity": 1,
+      "in_hero_catalog": true
+    },
+    {
+      "id": "elemental-hero-neos-alius",
+      "name_en": "Elemental HERO Neos Alius",
+      "name_cn_ref": "元素－英雄 次新宇侠",
+      "name_cn_user": "元素－英雄 次新宇侠",
+      "quantity": 4,
+      "in_hero_catalog": true
+    },
+    {
+      "id": "elemental-hero-neos",
+      "name_en": "Elemental HERO Neos",
+      "name_cn_ref": "元素－英雄 新宇侠",
+      "name_cn_user": "元素－英雄 新宇侠",
+      "quantity": 3,
+      "in_hero_catalog": true
+    },
+    {
+      "id": "destiny-hero-plasma",
+      "name_en": "Destiny HERO - Plasma",
+      "name_cn_ref": "命运－英雄 血魔-D",
+      "name_cn_user": "命运英雄 血魔帝",
+      "quantity": 1,
+      "in_hero_catalog": true
+    },
+    {
+      "id": "winged-kuriboh-lv6",
+      "name_en": "Winged Kuriboh LV6",
+      "name_cn_ref": "羽翼库里波 LV6",
+      "name_cn_user": "羽翼库里波 LV6",
+      "quantity": 2,
+      "in_hero_catalog": false,
+      "notes": "非 HERO 字段，但可出现在 HERO 构筑中。"
+    },
+    {
+      "id": "elemental-hero-liquid-soldier",
+      "name_en": "Elemental HERO Liquid Soldier",
+      "name_cn_ref": "元素－英雄 液态人",
+      "name_cn_user": "元素－英雄 液态人",
+      "quantity": 1,
+      "in_hero_catalog": true
+    },
+    {
+      "id": "destiny-hero-dreadmaster",
+      "name_en": "Destiny HERO - Dreadmaster",
+      "name_cn_ref": "命运－英雄 恐惧魔侠",
+      "name_cn_user": "命运－英雄 恐惧魔侠",
+      "quantity": 1,
+      "in_hero_catalog": true
+    },
+    {
+      "id": "destiny-hero-dasher",
+      "name_en": "Destiny HERO - Dasher",
+      "name_cn_ref": "命运－英雄 冲刺魔侠",
+      "name_cn_user": "命运－英雄 冲刺魔侠",
+      "quantity": 1,
+      "in_hero_catalog": true
+    },
+    {
+      "id": "destiny-hero-fear-monger",
+      "name_en": "Destiny HERO - Fear Monger",
+      "name_cn_ref": "命运英雄 破灭人",
+      "name_cn_user": "命运英雄 破灭小子",
+      "quantity": 5,
+      "in_hero_catalog": true
+    },
+    {
+      "id": "destiny-hero-defender",
+      "name_en": "Destiny HERO - Defender",
+      "name_cn_ref": "命运英雄 防御人",
+      "name_cn_user": "命运英雄 防御小子",
+      "quantity": 2,
+      "in_hero_catalog": true
     }
   ]
 }
