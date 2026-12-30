@@ -1,0 +1,3 @@
+# No runtime dependencies for the baseline. Python >= 3.10 is required.
+# Optional dev tooling:
+pytest>=8.0
